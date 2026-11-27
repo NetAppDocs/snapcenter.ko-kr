@@ -10,5 +10,9 @@ entries:
   url: "/upgrade/task_upgrade_snapcenter.html"
 - title: Linux 호스트에서 SnapCenter 서버를 업그레이드합니다
   url: "/upgrade/upgrade_snapcenter_server_linux.html"
+- title: 호스트를 최신 SnapCenter 버전으로 업그레이드
+  url: "/upgrade/learn-about-host-upgrades.html"
+- title: SnapCenter 플러그인 및 호스트 업그레이드
+  url: "/upgrade/upgrade-hosts-plugins.html"
 - title: 플러그인 패키지를 업그레이드합니다
   url: "/upgrade/task_upgrade_your_plug_in_packages.html"

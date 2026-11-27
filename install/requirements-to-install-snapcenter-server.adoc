@@ -13,6 +13,16 @@ summary: SnapCenter 서버를 설치하기 전에 모든 요구 사항이 충족
 [role="lead"]
 Windows 또는 Linux 호스트에 SnapCenter Server를 설치하기 전에 해당 환경의 모든 요구 사항을 검토하고 충족해야 합니다.
 
+[NOTE]
+====
+SnapCenter 요구 사항 및 지원되는 구성에 대한 최신 정보는 다음을 참조하십시오:
+
+* link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter 릴리스 노트"^]
+* link:https://docs.netapp.com/us-en/snapcenter/release-notes/upgrade-path.html["SnapCenter 업그레이드 경로"^]
+* link:../upgrade/learn-about-host-upgrades.html["호스트를 최신 SnapCenter 버전으로 업그레이드"]
+
+
+====
 
 
 [[domain-and-workgroup-requirements-for-windows-host]]
@@ -52,7 +62,7 @@ Microsoft Windows
 지원되는 버전에 대한 최신 정보는 다음을 참조하세요. https://imt.netapp.com/imt/imt.jsp?components=180321;&solution=1257&isHWU&src=IMT["NetApp 상호 운용성 매트릭스 툴"^].
  a| 
 * Red Hat Enterprise Linux(RHEL) 8 및 9
-* SUSE Linux Enterprise Server(SLES) 15
+* SUSE Linux Enterprise Server (SLES) 15 SP7
 
 
 지원되는 버전에 대한 최신 정보는 다음을 참조하세요. https://imt.netapp.com/imt/imt.jsp?components=180320;&solution=1257&isHWU&src=IMT["NetApp 상호 운용성 매트릭스 툴"^].
@@ -98,7 +108,7 @@ SnapCenter 리포지토리에 대한 최소 하드 드라이브 공간입니다
 8GB
 
 
-NOTE: 참고: SnapCenter 저장소가 설치된 동일한 드라이브에 SnapCenter 서버가 있는 경우 15 GB를 사용하는 것이 좋습니다.
+NOTE: SnapCenter 서버가 SnapCenter 저장소가 설치된 드라이브와 동일한 드라이브에 있는 경우 15GB의 여유 공간을 확보하는 것이 좋습니다.
  a| 
 해당 없음
 
@@ -107,8 +117,8 @@ NOTE: 참고: SnapCenter 저장소가 설치된 동일한 드라이브에 SnapCe
  a| 
 필요한 소프트웨어 패키지
  a| 
-* ASP.NET Core Runtime 10.0.7 Hosting Bundle(또는 이후 버전)
-* PowerShell 7.6.1 이상
+* ASP.NET Core Runtime 10.0.10 Hosting Bundle(또는 이후 버전)
+* PowerShell 7.6.4 이상
 
 
 특정 SnapCenter 버전에 대해 검증된 최신 버전의 ASP.NET Core 및 PowerShell은 link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter 소프트웨어 릴리스 노트"^]을 참조하십시오.
@@ -116,7 +126,7 @@ NOTE: 참고: SnapCenter 저장소가 설치된 동일한 드라이브에 SnapCe
 NET 관련 문제 해결에 대한 자세한 내용은 을 참조하십시오 https://kb.netapp.com/Advice_and_Troubleshooting/Data_Protection_and_Security/SnapCenter/SnapCenter_upgrade_or_install_fails_with_%22This_KB_is_not_related_to_the_OS%22["인터넷에 연결되지 않은 기존 시스템의 경우 SnapCenter 업그레이드 또는 설치가 실패합니다"^].
  a| 
 * .NET Framework 8.0.12(및 이후의 모든 8.0.x 패치)
-* PowerShell 7.6.1 이상
+* PowerShell 7.6.4 이상
 * Nginx는 역방향 프록시로 사용할 수 있는 웹 서버입니다
 * Perl
 * PAM-devel의 약어입니다
@@ -172,198 +182,388 @@ SnapCenter 소프트웨어에서는 구성 요소 간 통신을 위해 서로 �
 다음 표에는 여러 포트와 해당 기본값이 나와 있습니다.
 
 |===
-| 포트 이름 | 포트 번호 | 프로토콜 | 방향 | 설명 
+| 이름 | 숫자 | 프로토콜 | 방향 | 방화벽 | 맞춤 설정 가능 | 목적 
 
 
  a| 
-SnapCenter 웹 포트
+SnapCenter 웹
  a| 
 8146
  a| 
 HTTPS
  a| 
-양방향
+SnapCenter 서버로 들어오는 트래픽
  a| 
-이 포트는 SnapCenter 클라이언트(SnapCenter 사용자)와 SnapCenter 서버 간의 통신에 사용되며 플러그인 호스트에서 SnapCenter 서버로의 통신에도 사용됩니다.
-
-포트 번호를 사용자 지정할 수 있습니다.
+SnapCenter 서버에서 열기
+ a| 
+예
+ a| 
+브라우저, REST, PowerShell 및 플러그인 호스트 콜백
 
 
 
  a| 
-SnapCenter SMCore 통신 포트입니다
+SnapCenter SMCore 통신
  a| 
 8145
  a| 
 HTTPS
  a| 
-양방향
+SnapCenter 서버에서 플러그인 호스트로
  a| 
-이 포트는 SnapCenter 서버와 SnapCenter 플러그인이 설치된 호스트 간의 통신에 사용됩니다.
-
-포트 번호를 사용자 지정할 수 있습니다.
+각 플러그인 호스트에서 인바운드 연결을 엽니다
+ a| 
+예
+ a| 
+SnapCenter 서버에서 SMCore(Windows) 또는 SPL(Linux/AIX)로
 
 
 
  a| 
-스케줄러 서비스 포트
+스케줄러 서비스
  a| 
 8154
  a| 
 HTTPS
  a| 
+SnapCenter 서버의 로컬 호스트
  a| 
-이 포트는 SnapCenter 서버 호스트 내의 모든 관리형 플러그인에 대한 SnapCenter 스케줄러 워크플로우를 중앙 집중식으로 조정하는 데 사용됩니다.
-
-포트 번호를 사용자 지정할 수 있습니다.
+독립 실행형에는 해당 없음
+ a| 
+예
+ a| 
+WebApp에서 로컬 스케줄러 API로
 
 
 
  a| 
-RabbitMQ 포트
+RabbitMQ
  a| 
 5672
  a| 
-TCP
+TCP(AMQP)
  a| 
+SnapCenter 서버의 로컬 호스트
  a| 
-RabbitMQ가 수신 대기하는 기본 포트이며 스케줄러 서비스와 SnapCenter 간의 게시자-가입자 모델 통신에 사용됩니다.
+127.0.0.1에 바인딩됨
+ a| 
+아니요
+ a| 
+스케줄러 및 SnapCenter 메시징
 
 
 
  a| 
-MySQL 포트
+MySQL 리포지토리
  a| 
 3306
  a| 
-HTTPS
+TCP(TLS 선택 사항)
  a| 
+SnapCenter 서버에서 MySQL로
  a| 
-이 포트는 SnapCenter 리포지토리 데이터베이스와 통신하는 데 사용됩니다. SnapCenter 서버에서 MySQL 서버로의 보안 연결을 만들 수 있습니다. link:../install/concept_configure_secured_mysql_connections_with_snapcenter_server.html["자세한 정보"]
+MySQL이 로컬인 경우에는 없음
+ a| 
+아니요 (3306으로 고정됨)
+ a| 
+SnapCenter 리포지토리 데이터베이스
 
 
 
  a| 
-Windows 플러그인 호스트
+Windows 플러그인 설치
  a| 
-135, 445
+135, 445, 49152–65535
  a| 
 TCP
  a| 
+SnapCenter 서버에서 Windows 플러그인 호스트로
  a| 
-이 포트는 SnapCenter 서버와 플러그인이 설치되고 있는 호스트 간의 통신에 사용됩니다. Microsoft에서 지정한 추가 동적 포트 범위도 열려 있어야 합니다.
+푸시 설치 중 플러그인 호스트의 인바운드
+ a| 
+아니요
+ a| 
+원격 설치를 위한 RPC, SMB 및 동적 RPC 범위
 
 
 
  a| 
-Linux 또는 AIX 플러그인 호스트
+Linux 또는 AIX 플러그인 설치
  a| 
 22
  a| 
-SSH를 클릭합니다
+SSH(TCP)
  a| 
-단방향
+SnapCenter 서버에서 플러그인 호스트로
  a| 
-이 포트는 서버에서 클라이언트 호스트로 초기화된 SnapCenter 서버와 호스트 간의 통신에 사용됩니다.
+플러그인 호스트의 인바운드 SSH
+ a| 
+SSH 포트가 변경된 경우에만
+ a| 
+푸시 설치 및 호스트 명령
 
 
 
  a| 
-Windows, Linux 또는 AIX용 SnapCenter 플러그인 패키지
- a| 
-8145
- a| 
-HTTPS
- a| 
-양방향
- a| 
-이 포트는 플러그인 패키지가 설치된 SMCore와 호스트 간의 통신에 사용됩니다. 사용자 정의 가능.
-
-포트 번호를 사용자 지정할 수 있습니다.
-
-
-
- a| 
-Oracle 데이터베이스용 SnapCenter 플러그인
+Oracle 플러그인
  a| 
 27216
  a| 
+TCP
  a| 
+Oracle 플러그인 호스트의 로컬호스트
  a| 
-기본 JDBC 포트는 Oracle용 플러그인에서 Oracle 데이터베이스에 연결하는 데 사용됩니다.
+없음
+ a| 
+예
+ a| 
+OCI-JDBC 원격 객체 레지스트리(1521 포트의 Oracle 리스너가 아님)
 
 
 
  a| 
-Exchange 데이터베이스용 SnapCenter 플러그인
+Exchange 플러그인
  a| 
 909
  a| 
+NET.TCP
  a| 
+Exchange 호스트의 로컬 호스트
  a| 
-기본 네트입니다. TCP 포트는 Windows용 플러그인에서 Exchange VSS 콜백에 연결하는 데 사용됩니다.
+없음
+ a| 
+예
+ a| 
+SnapDrive 서비스와 NetApp VSS 공급자
 
 
 
  a| 
-SnapCenter에 대해 NetApp 지원 플러그인
+NetApp 지원 플러그인(SCC)
  a| 
 9090
  a| 
 HTTPS
  a| 
+플러그인 호스트의 로컬호스트
  a| 
-이는 플러그인 호스트에서만 사용되는 내부 포트입니다. 방화벽 예외가 필요하지 않습니다.
-
-SnapCenter 서버와 플러그인 간의 통신은 포트 8145를 통해 라우팅됩니다.
-
-
-
+없음
  a| 
-ONTAP 클러스터 또는 SVM 통신 포트
+아니요
  a| 
-* 443(HTTPS)
-* 80(HTTP)
-
- a| 
-* HTTPS
-* HTTP
-
- a| 
-양방향
- a| 
-이 포트는 SnapCenter Server를 실행하는 호스트와 SVM 간 통신에 SAL(Storage Abstraction Layer)에서 사용됩니다. 이 포트는 현재 SnapCenter 플러그인 호스트와 SVM 간 통신에 SnapCenter의 SAL에서 사용됩니다.
+SPL에서 로컬 사용자 지정 플러그인 프로세스로
 
 
 
  a| 
-SAP HANA 데이터베이스용 SnapCenter 플러그인
+ONTAP 클러스터 또는 SVM
  a| 
-* 3instance_number13를 참조하십시오
-* 3instance_number15를 참조하십시오
-
+443(HTTPS), 80(HTTP)
  a| 
-* HTTPS
-* HTTP
-
+HTTPS / HTTP
  a| 
-양방향
+SnapCenter 서버 및 Windows 플러그인 호스트에서 ONTAP 관리 LIF로의 아웃바운드
  a| 
-MDC(멀티테넌트 데이터베이스 컨테이너) 단일 테넌트의 경우 포트 번호는 13으로 끝나며 MDC가 아닌 경우 포트 번호는 15로 끝납니다.
-
-포트 번호를 사용자 지정할 수 있습니다.
+아웃바운드
+ a| 
+아니요
+ a| 
+스토리지 추상화 계층(SAL)
 
 
 
  a| 
-PostgreSQL용 SnapCenter 플러그인
+SAP HANA 플러그인
+ a| 
+3NN13, 3NN15, 3NN41
+ a| 
+TCP(TLS 선택 사항)
+ a| 
+플러그인 호스트에서 HANA 호스트로
+ a| 
+플러그인 호스트에서 HANA 호스트로 들어오는 인바운드
+ a| 
+네, 인스턴스 기준입니다.
+ a| 
+SQL 액세스(SAP HANA SQL 테이블 참조)
+
+
+
+ a| 
+PostgreSQL 플러그인
  a| 
 5432
  a| 
+TCP(TLS 선택 사항)
  a| 
+PostgreSQL용 플러그인 호스트
  a| 
-이 포트는 PostgreSQL용 플러그인에서 PostgreSQL 클러스터로의 통신에 사용되는 기본 PostgreSQL 포트입니다.
+데이터베이스 호스트의 인바운드
+ a| 
+예
+ a| 
+PostgreSQL 클라이언트 연결
 
-포트 번호를 사용자 지정할 수 있습니다.
+
+
+ a| 
+Active Directory
+ a| 
+389, 636
+ a| 
+TCP(LDAP, LDAPS)
+ a| 
+SnapCenter 서버에서 도메인 컨트롤러로
+ a| 
+-
+ a| 
+-
+ a| 
+도메인 인증
+
+
+
+ a| 
+Linux SnapCenter 내부 웹
+ a| 
+8147
+ a| 
+HTTP
+ a| 
+Linux SnapCenter 서버의 로컬 호스트
+ a| 
+-
+ a| 
+-
+ a| 
+내부 WebApp 포트(8146은 외부로 유지됨)
+
+
+
+ a| 
+SMCore가 있는 경우의 Linux SPL
+ a| 
+9091
+ a| 
+HTTPS
+ a| 
+SnapCenter 서버를 해당 Linux 호스트에 연결
+ a| 
+-
+ a| 
+-
+ a| 
+SMCore가 존재할 때의 SPL 통신
 
 |===
+
+
+[[sap-hana-sql-ports-client-connections-instance-nn]]
+=== SAP HANA SQL 포트(클라이언트 연결, 인스턴스 NN)
+
+|===
+| 데이터베이스 | 포트 패턴 | 인스턴스 00 | 인스턴스 01 
+
+
+ a| 
+SYSTEMDB (멀티테넌트)
+ a| 
+3NN13
+ a| 
+30013
+ a| 
+30113
+
+
+
+ a| 
+첫 번째 테넌트 또는 단일 컨테이너 데이터베이스
+ a| 
+3NN15
+ a| 
+30015
+ a| 
+30115
+
+
+
+ a| 
+두 번째 테넌트
+ a| 
+3NN41
+ a| 
+30041
+ a| 
+30141
+
+
+
+ a| 
+각 추가 테넌트
+ a| 
+이전 포트 + 3
+ a| 
+30044, 30047, …
+ a| 
+30144, 30147, …
+
+|===
+
+
+[[sap-hana-system-replication-hsr-ports-instance-nn]]
+=== SAP HANA 시스템 복제(HSR) 포트, 인스턴스 NN
+
+|===
+| 포트 | 프로토콜 | 방향 | 목적 
+
+
+ a| 
+4NN00–4NN99
+ a| 
+TCP
+ a| 
+기본 호스트 ↔ 보조 호스트
+ a| 
+전체 범위가 HSR용으로 예약되어 있습니다. 두 사이트 모두에서 사용 가능해야 합니다.
+
+
+
+ a| 
+4NN01
+ a| 
+TCP
+ a| 
+운영 → 보조
+ a| 
+로그 및 데이터 전송(멀티테넌트)
+
+
+
+ a| 
+4NN02
+ a| 
+TCP
+ a| 
+운영 ↔ 보조
+ a| 
+암호화되지 않은 메타데이터.  `hdbnsutil -sr_register`에서 사용합니다.
+
+
+
+ a| 
+4NN06
+ a| 
+TCP
+ a| 
+운영 ↔ 보조
+ a| 
+암호화된 메타데이터
+
+|===
+[NOTE]
+====
+* 멀티테넌트 시스템의 기본 복제 포트 오프셋은 10000입니다.
+* 단일 컨테이너에서 변환된 시스템은 오프셋 100을 유지하므로 인스턴스 NN+1은 양쪽 사이트 모두에서 사용 가능해야 합니다.
+
+
+====

@@ -2112,15 +2112,7 @@
   <block id="718d9231009edb9654b9f6f52346a835" category="list-text">방화벽, 프록시 또는 기타 네트워크 장치가 연결을 방해해서는 안 됩니다.</block>
   <block id="eceb61ca100437ca326b49341fc1f909" category="list-text">SnapCenter를 설치할 때 사용자 지정 포트를 지정하는 경우 SnapCenter 플러그인 로더의 해당 포트에 대한 방화벽 규칙을 플러그인 호스트에 추가해야 합니다.</block>
   <block id="29e256a27c9d420cee02c5cda005de01" category="paragraph">다음 표에는 여러 포트와 해당 기본값이 나와 있습니다.</block>
-  <block id="18622e175ff22b2375f9cbc2314b3285" category="paragraph">SnapCenter SMCore 통신 포트입니다</block>
-  <block id="91ca015b30de2a05aff2f16ec93231dd" category="paragraph">MySQL 포트</block>
-  <block id="4abc501abe98e95144eba2c4d17174ad" category="paragraph">Windows 플러그인 호스트</block>
-  <block id="31287d49a8a96de2e8d195c76a865396" category="paragraph">Linux 또는 AIX 플러그인 호스트</block>
   <block id="2e41c2081a8838f41650e76a978d4057" category="paragraph">Oracle 데이터베이스용 SnapCenter 플러그인</block>
-  <block id="7d75ac58eb57fae611a633f5e57d62d0" category="paragraph">기본 JDBC 포트는 Oracle용 플러그인에서 Oracle 데이터베이스에 연결하는 데 사용됩니다.</block>
-  <block id="48552dce4d9810446c70f66f21f08120" category="paragraph">ONTAP 클러스터 또는 SVM 통신 포트</block>
-  <block id="a26bff28c23606c7396b4619af8af1bd" category="paragraph">이 포트는 SnapCenter Server를 실행하는 호스트와 SVM 간 통신에 SAL(Storage Abstraction Layer)에서 사용됩니다. 이 포트는 현재 SnapCenter 플러그인 호스트와 SVM 간 통신에 SnapCenter의 SAL에서 사용됩니다.</block>
-  <block id="5afe34fece774db451a111901841c2f9" category="paragraph">MDC(멀티테넌트 데이터베이스 컨테이너) 단일 테넌트의 경우 포트 번호는 13으로 끝나며 MDC가 아닌 경우 포트 번호는 15로 끝납니다.</block>
   <block id="64bb1889b18f67515f842e9731742a31" category="summary">CA 인증서를 구성하고 SnapCenter 서버에 대해 CA 인증서 유효성 검사를 활성화해야 합니다.</block>
   <block id="059fe1123e48629ed1d6514462f294b2" category="doc">SnapCenter에 대해 CA 인증서를 활성화합니다</block>
   <block id="07d333070d0435446600383ad0be9b41" category="list-text">Set-SmCertificateSettings cmdlet을 사용하여 CA 인증서를 활성화하거나 비활성화할 수 있습니다.</block>
@@ -7646,18 +7638,11 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="e229f2a31adf5bd88e8925c96feb81d2" category="list-text">제품 라인 드롭다운에서 * SnapCenter * 를 선택합니다.</block>
   <block id="cf46417d06a0356fc053eba2626759a2" category="list-text">청구 공급자를 선택합니다.</block>
   <block id="98d7dda5167a79acadd993f0ad819512" category="list-text">20자리 SnapCenter 인스턴스 ID를 입력하십시오.</block>
-  <block id="a22e3c4898555ed30acf91192f3c301a" category="paragraph">스케줄러 서비스 포트</block>
-  <block id="0703d446ecd330b75f76dab17472df37" category="paragraph">이 포트는 SnapCenter 서버 호스트 내의 모든 관리형 플러그인에 대한 SnapCenter 스케줄러 워크플로우를 중앙 집중식으로 조정하는 데 사용됩니다.</block>
-  <block id="10dbf6dc6b3b30fd58efded1253516d8" category="paragraph">Exchange 데이터베이스용 SnapCenter 플러그인</block>
-  <block id="b0ca30368b247fa738c8bdba36dd4d73" category="paragraph">기본 네트입니다. TCP 포트는 Windows용 플러그인에서 Exchange VSS 콜백에 연결하는 데 사용됩니다.</block>
-  <block id="cc0974b8a511f2e4b4d021cda6e5e820" category="paragraph">SnapCenter에 대해 NetApp 지원 플러그인</block>
   <block id="6905661e5d7f8f3e6a4faffbbab0f627" category="cell">Windows 호스트 요구 사항</block>
   <block id="e7074f744b12e993cbdc6c77ee980b3e" category="list-text">Red Hat Enterprise Linux(RHEL) 8 및 9</block>
-  <block id="447430d602cceb081264e037425cd96e" category="list-text">SUSE Linux Enterprise Server(SLES) 15</block>
   <block id="58fcf439498ea50f357222fa8b3b151e" category="paragraph">7 GB</block>
   <block id="a1fb12d161d2304544584ed2d9b82082" category="admonition">SnapCenter 서버가 설치된 동일한 드라이브에 SnapCenter 저장소가 있는 경우 15 GB를 사용하는 것이 좋습니다.</block>
   <block id="9f101c0e6e5929a04c9e7663fdf91eda" category="paragraph">15 GB</block>
-  <block id="d6874413f4fac004d1cb83f02eccc33c" category="admonition">참고: SnapCenter 저장소가 설치된 동일한 드라이브에 SnapCenter 서버가 있는 경우 15 GB를 사용하는 것이 좋습니다.</block>
   <block id="149d1be25c7d76696b875863179ac66d" category="list-text">Nginx는 역방향 프록시로 사용할 수 있는 웹 서버입니다</block>
   <block id="6d4ed4face9b51c5caae12208e47fa1e" category="paragraph">PAM(Pluggable Authentication Modules)은 시스템 관리자가 인증을 수행하는 프로그램을 다시 컴파일하지 않고도 인증 정책을 설정할 수 있는 시스템 보안 도구입니다.</block>
   <block id="2e2da9aed107a3761b9b4f5441c315fc" category="summary">기존 NetApp 계정이 없는 경우 다음 단계에 따라 소프트웨어 액세스를 등록해야 합니다.</block>
@@ -7829,14 +7814,9 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="a66f61607659e55e7eada5fa0eae6772" category="list-text">_/opt/netapp/snapcenter/SnapManagerWeb/Repository/sc_unix_plugins_checksum.txt_if SnapCenter 서버가 Linux 호스트에 설치되어 있는 경우.</block>
   <block id="3fa350da506fa7200b72bccb8adedef0" category="list-text">자동 검색된 리소스의 경우 SFSR에서 복구가 지원됩니다.</block>
   <block id="e489b53bcd8344a56dd6eaa6d10a4904" category="list-text">자동 복구가 지원되지 않습니다.</block>
-  <block id="ebf2b152acd84c2b64a2816e05a1253c" category="list-text">Restore Scope 페이지에서 * Complete Resource * 를 선택하여 IBM DB2 데이터베이스의 구성된 데이터 볼륨을 복원합니다.</block>
-  <block id="509e2ba2190a9690c9ebff6cb0e2b74d" category="paragraph">자동 검색된 리소스에 대해서는 마운트 해제 명령이 필요하지 않습니다.</block>
-  <block id="c90dd548c691ca9f32913357e116af19" category="paragraph">자동 검색된 리소스에 대해서는 마운트 명령이 필요하지 않습니다.</block>
-  <block id="63da44e9da033b590dde9b4ad197a492" category="paragraph">롤포워드 상태가 "DB Pending" 상태인 경우에만 복구가 가능합니다. 이 상태는 아카이브 로깅이 활성화된 DB2 데이터베이스에 적용됩니다.</block>
   <block id="a1d5af660c5e2d1e4fad83bdc58b7ce2" category="admonition">AppObjectId는 "Host\Plugin\UID"입니다. 여기서 UID=&lt;instance_name&gt;는 수동으로 검색된 DB2 인스턴스 리소스용이고 UID=&lt;instance_name&gt;\&lt;databse_name&gt;는 IBM DB2 데이터베이스 리소스용입니다. get-smResources cmdlet에서 ResourceID를 가져올 수 있습니다.</block>
   <block id="6bd0747e41f5cc71876f961107d5cde4" category="paragraph"><block ref="5c7d1c91ee3f41bdd6f718a502a5613f" category="inline-link-rx"></block>..</block>
   <block id="ba315e9de1111ac853f33529fa2cd3d3" category="doc">수동으로 추가한 리소스 백업을 복원합니다</block>
-  <block id="0ddabc0cd6d62f0dd9bfd16db895a073" category="list-text">Complete Resource * 를 선택하면 IBM DB2 데이터베이스의 구성된 모든 데이터 볼륨이 복구됩니다.</block>
   <block id="f710888d31ffa378d3f09201379fa846" category="doc">IBM DB2용 SnapCenter 플러그인에 대한 자격 증명을 설정합니다</block>
   <block id="9acfd3e3a78cc13a8e1c2817f7b54348" category="summary">SnapCenter는 플러그인 애플리케이션 및 스토리지 시스템의 NetApp 기술과 통합됩니다. IBM DB2 데이터베이스용 플러그인으로 작업하려면 SnapCenter 그래픽 사용자 인터페이스를 사용합니다.</block>
   <block id="95902d624b69ea4a39c19f5b019d49fe" category="doc">IBM DB2용 SnapCenter 플러그인 기능</block>
@@ -8379,8 +8359,6 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="e20a4407f4a132523f0ff53a11de8ea9" category="paragraph">다음 예제에서는 SnapManager.Web.UI.dll.config 파일에서 업데이트된 MySQLProtocol 키의 값을 보여 줍니다.</block>
   <block id="282f609628cc0aa1febc1031254fda4e" category="list-text">SnapManager.Web.UI.dll.config 파일을 두 HA 노드에 대해 my.ini 파일의 [client] 섹션에서 지정한 경로로 업데이트합니다.</block>
   <block id="be9f9eca92a7b91f5cf9f485b92f2f33" category="admonition">CA 인증서 RSA 키 길이는 최소 3072비트여야 합니다.</block>
-  <block id="064270f4c1b637c782011391ccc057cb" category="paragraph">RabbitMQ 포트</block>
-  <block id="c55a170d16570920e099a9e43d38db67" category="paragraph">RabbitMQ가 수신 대기하는 기본 포트이며 스케줄러 서비스와 SnapCenter 간의 게시자-가입자 모델 통신에 사용됩니다.</block>
   <block id="fc25be62e75052437e6fa7b8d1571f48" category="open-title">SnapCenter UI</block>
   <block id="41269337bd4507838c6bb1bd7b2141c3" category="sidebar">DB2 데이터베이스를 백업합니다</block>
   <block id="e8bec8246398463ed040582acbbd61f4" category="admonition">백업 작업 상태가 표시되지만 <block ref="718fe53e11bbf4bb30ca7e885db5e6f5" category="inline-image-macro-rx" type="image"></block>작업 세부 정보를 클릭하면 백업 작업의 일부 하위 작업이 아직 진행 중이거나 경고 기호로 표시된 것을 볼 수 있습니다.</block>
@@ -8633,39 +8611,20 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="a0f3e47cc5179a026d7b861797055f6d" category="list-text">RDM(Raw Device Mapping)</block>
   <block id="da612433b3e7d1bdc94a92a26f362677" category="list-text">LockVault 를 클릭합니다</block>
   <block id="980869fd79cd78a3682752206f149791" category="list-text">스냅샷 이름 바꾸기</block>
-  <block id="bc3c828cce582fafd1e35e77b8c84327" category="cell">포트 이름</block>
-  <block id="f78fb51edae6a69d5e1e911a2b6fc268" category="cell">포트 번호</block>
   <block id="02674a4ef33e11c879283629996c8ff8" category="cell">방향</block>
   <block id="202ed3792e2cfa7318b12ead83763c37" category="paragraph">8146</block>
   <block id="0e8433f9a404f1f3ba601c14b026d321" category="paragraph">HTTPS</block>
-  <block id="abd4328c725637aabedbd02d3b7ffd40" category="paragraph">양방향</block>
-  <block id="57866de61bc9736856544f9431bab0fc" category="paragraph">이 포트는 SnapCenter 클라이언트(SnapCenter 사용자)와 SnapCenter 서버 간의 통신에 사용되며 플러그인 호스트에서 SnapCenter 서버로의 통신에도 사용됩니다.</block>
-  <block id="bb07f54f9658822141c38bac46449ce8" category="paragraph">포트 번호를 사용자 지정할 수 있습니다.</block>
   <block id="0c0cfd9478c6551fbfe74a7acb6fc037" category="paragraph">8145</block>
-  <block id="bb68b5529560433e58ff13eb45622724" category="paragraph">이 포트는 SnapCenter 서버와 SnapCenter 플러그인이 설치된 호스트 간의 통신에 사용됩니다.</block>
   <block id="d627f44819e0cdb235a1ba10dc32df2e" category="paragraph">8154</block>
   <block id="e7c573c14a09b84f6b7782ce3965f335" category="paragraph">5672</block>
   <block id="b136ef5f6a01d816991fe3cf7a6ac763" category="paragraph">TCP</block>
   <block id="16fc18d787294ad5171100e33d05d4e2" category="paragraph">3306</block>
-  <block id="7da8090ec8d5ceac88850953ed8ca77e" category="paragraph">이 포트는 SnapCenter 리포지토리 데이터베이스와 통신하는 데 사용됩니다. SnapCenter 서버에서 MySQL 서버로의 보안 연결을 만들 수 있습니다. <block ref="cd7568118ad87382648cb2133a315ffd" category="inline-link-macro-rx"></block></block>
-  <block id="a1639b6147c7f85402852464ce33b9ae" category="paragraph">135, 445</block>
-  <block id="5d8dd57144f3173af07b91e57b3e3365" category="paragraph">이 포트는 SnapCenter 서버와 플러그인이 설치되고 있는 호스트 간의 통신에 사용됩니다. Microsoft에서 지정한 추가 동적 포트 범위도 열려 있어야 합니다.</block>
   <block id="b6d767d2f8ed5d21a44b0e5886680cb9" category="paragraph">22</block>
-  <block id="765553e6c7ac8592c389acb9878a050a" category="paragraph">SSH를 클릭합니다</block>
-  <block id="7c91d399b1b0815caa55eebe8056c2b7" category="paragraph">단방향</block>
-  <block id="64ec1e1554e8fa08090ea258f520c9e9" category="paragraph">이 포트는 서버에서 클라이언트 호스트로 초기화된 SnapCenter 서버와 호스트 간의 통신에 사용됩니다.</block>
-  <block id="39a36a098454e387df2924220bccc000" category="paragraph">Windows, Linux 또는 AIX용 SnapCenter 플러그인 패키지</block>
-  <block id="37069e85e2aa11a189d1cd3d878993f0" category="paragraph">이 포트는 플러그인 패키지가 설치된 SMCore와 호스트 간의 통신에 사용됩니다. 사용자 정의 가능.</block>
   <block id="617eed14b937d3e2c5cec24f79eb134d" category="paragraph">27216</block>
   <block id="a4300b002bcfb71f291dac175d52df94" category="paragraph">909</block>
   <block id="38f629170ac3ab74b9d6d2cc411c2f3c" category="paragraph">9090</block>
-  <block id="faddd57d1fffbff724d6e92950b8e8c3" category="list-text">443(HTTPS)</block>
-  <block id="1c6bde00cd912e15a51576cfce7d0f55" category="list-text">80(HTTP)</block>
   <block id="293c9ea246ff9985dc6f62a650f78986" category="list-text">HTTP</block>
-  <block id="4e364bac618760c41023e54190a70ba0" category="list-text">3instance_number13를 참조하십시오</block>
-  <block id="c168c4383d3f0e3cae7be4b16b75d74b" category="list-text">3instance_number15를 참조하십시오</block>
   <block id="2e92962c0b6996add9517e4242ea9bdc" category="paragraph">5432</block>
-  <block id="b8231355e7b2029d105ac5543f0e6aa8" category="paragraph">이 포트는 PostgreSQL용 플러그인에서 PostgreSQL 클러스터로의 통신에 사용되는 기본 PostgreSQL 포트입니다.</block>
   <block id="8c16affd19f6d2610f039e0bf745fe04" category="list-text">.NET Framework 8.0.12(및 이후의 모든 8.0.x 패치)</block>
   <block id="36ab4d2d051baac565e5a2261da2c98d" category="admonition">ASP.NET Core는 Windows의 SnapCenter 서버에 있는 임시 파일 시스템에 액세스하려면 IIS_IUSRS가 필요합니다.</block>
   <block id="de14602aec2aa05e977975d7781f0163" category="paragraph">사용 권한 목록에 대한 자세한 내용은 을 참조하십시오 <block ref="d791b2cd4a5fa29c456ec537e56c834d" category="inline-link-macro-rx"></block>.</block>
@@ -9120,8 +9079,6 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="ee1ef6cf0f3971b44eb2abcac958fb8d" category="list-text">FlexGroup 볼륨</block>
   <block id="29a720af33d29332fae31060b6910f77" category="list-text">ASA, AFF 또는 FAS 스토리지 시스템에서 ASA r2 스토리지 시스템으로 마이그레이션</block>
   <block id="dbc2c133826d732ac86927b2062c928d" category="list-text">SQL 플러그인 호스트의 로그 디렉토리의 2차 프로비저닝</block>
-  <block id="e29e29246a71235f47845c88c4a61f52" category="paragraph">이는 플러그인 호스트에서만 사용되는 내부 포트입니다. 방화벽 예외가 필요하지 않습니다.</block>
-  <block id="225b299c2a6edae75ebfaff049e07f4e" category="paragraph">SnapCenter 서버와 플러그인 간의 통신은 포트 8145를 통해 라우팅됩니다.</block>
   <block id="0b30312a6625cb4a7b0de67a44ddd45a" category="summary">Linux 호스트에서 SnapCenter IBM Db2Plug-ins 서비스에 대한 CA 인증서 구성</block>
   <block id="65acd7dc10bede8dffde6b75a88e10ce" category="summary">Linux 호스트에서 SnapCenter MySQL 플러그인 서비스에 대한 CA 인증서 구성</block>
   <block id="755c3af5dacbed1425beceef56b811a7" category="paragraph">NetApp은 SnapCenter에 내장된 플러그인 프레임워크를 사용하여 ONTAP 스토리지의 데이터 볼륨에 대한 데이터 보호 작업을 수행하는 스토리지 플러그인을 제공합니다.</block>
@@ -9139,7 +9096,6 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="89befeb3776cdd11052fa85b6e4f4928" category="list-text">SnapCenter 서버 호스트나 플러그인 호스트에서 수정한 모든 SnapCenter 구성 파일을 백업하세요.</block>
   <block id="aaac04103c1097d63b5a7be06269c7d9" category="list-text">SnapCenter 5.0에 여러 버전의 사용자 지정 플러그인을 설치한 경우 6.0 이상으로 업그레이드하기 전에 PowerShell cmdlet을 실행하여 SnapCenter 저장소(NSM 데이터베이스)에서 최신 버전을 제외한 모든 이전 버전의 사용자 지정 플러그인을 제거해야 합니다.</block>
   <block id="b81129baefdfc97f130bbcee1da98ce6" category="list-text">달리다<block ref="5127bb5818426c9a226f86808b688df6" prefix=" " category="inline-code"></block> SnapCenterAdmin 역할 자격 증명을 사용하여 로그인합니다.</block>
-  <block id="e11a306a86d86aaffa2d69ff55fb9302" category="list-text">달리다<block ref="4c7adb4c09f9d1c7b33d1cf906860d34" prefix=" " category="inline-code"></block></block>
   <block id="922142e2126839c9c17b4801781905c0" category="inline-link">SnapCenter 6.0 이상으로 업그레이드가 실패합니다.</block>
   <block id="b644e2b1fd194b2e530e570c13e0336d" category="paragraph">자세한 내용은 다음을 참조하세요. <block ref="2f58e6674e7cd1d2be8dd8a7ec9f27f2" category="inline-link-rx"></block> .</block>
   <block id="9593a30d4190c278ff6dcb05dd8f4490" category="list-text">업그레이드하는 동안 SnapCenter SQL 스크립트를 실행하여 NSM 데이터베이스의 Exchange 데이터를 업데이트하고 DAG 및 호스트 약어를 FQDN으로 변환합니다. 이는 Exchange 플러그인과 함께 SnapCenter Server를 사용하는 경우에만 적용됩니다.</block>
@@ -9277,7 +9233,6 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="995c8f79a8e07fbd8d519e45d03d6004" category="paragraph">강화되고 재구성된 BlueXP 기반을 기반으로 구축된 NetApp 콘솔은 엔터프라이즈급 온프레미스 및 클라우드 환경 전반에서 NetApp 스토리지와 NetApp 데이터 서비스를 중앙에서 관리하여 실시간 통찰력, 더 빠른 워크플로, 간소화된 관리를 제공하며, 높은 보안성과 규정 준수를 보장합니다.</block>
   <block id="2ef9d641d45afe99b74ad6f9a9f797ad" category="inline-link-macro">NetApp 콘솔 릴리스 노트</block>
   <block id="1e3eeac5409758903bc21870184a640a" category="paragraph">변경된 사항에 대한 자세한 내용은 다음을 참조하세요.<block ref="06d876b9fcdfcba8772d93beac1ca38b" category="inline-link-macro-rx"></block> .</block>
-  <block id="e6f36a956625505e0a3733e3e0073fa0" category="paragraph">SnapCenter 웹 포트</block>
   <block id="da994c44eacde8f5cafe8883779cb695" category="sidebar">SnapCenter 기술 보고서</block>
   <block id="a5ae087d92fe3db87c6e8de8e579868c" category="paragraph">지원되는 버전에 대한 최신 정보는 다음을 참조하세요.<block ref="845d98cf9e1414112b381d552d9c8014" category="inline-link-rx"></block>.</block>
   <block id="96210757b8412d030188fecde28ceb9d" category="paragraph">SnapCenter 프로비저닝 및 데이터 보호 지원은 Windows Server에서 제공됩니다. 지원되는 버전에 대한 최신 정보는 다음을 참조하세요. <block ref="6c9a8409bf98d8a8939e1ebaf2e43454" category="inline-link-rx"></block>.</block>
@@ -10058,4 +10013,263 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="a83a9a8dd992eb258a6c4abc6c6b2c97" category="paragraph">SnapCenter 소프트웨어 6.2.3 릴리스에는 새로운 기능이나 개선 사항이 포함되어 있지 않습니다.</block>
   <block id="064072d3b881bfbb5d5f6ea225eb8867" category="paragraph">호스트를 SnapCenter 6.2.3으로 업그레이드하려면 <block ref="c12c01bc09a3f61e41d7f2a98eb13862" category="inline-link-macro-rx"></block>에서 *호스트를 SnapCenter 6.2.3으로 업그레이드*를 참조하여 호스트 업그레이드에 대한 자세한 내용을 확인하십시오.</block>
   <block id="6fc609e22b9ec71526720e491d7f9a37" category="paragraph">호스트를 SnapCenter 6.2.3으로 업그레이드하는 방법에 대한 자세한 내용은 <block ref="c12c01bc09a3f61e41d7f2a98eb13862" category="inline-link-macro-rx"></block>의 *호스트를 SnapCenter 6.2.3으로 업그레이드*를 참조하십시오.</block>
+  <block id="88e2cea2713e39e9f0807851b2b0ae26" category="paragraph">SnapCenter 요구 사항 및 지원되는 구성에 대한 최신 정보는 다음을 참조하십시오:</block>
+  <block id="c12c01bc09a3f61e41d7f2a98eb13862" category="list-text"><block ref="c12c01bc09a3f61e41d7f2a98eb13862" category="inline-link-macro-rx"></block></block>
+  <block id="399bd8e31f57cdc1aac9a44a13524ab0" category="inline-link-macro">SnapCenter 업그레이드 경로</block>
+  <block id="b5c00113a1c3294d46bc2cddc16514d6" category="list-text"><block ref="b5c00113a1c3294d46bc2cddc16514d6" category="inline-link-macro-rx"></block></block>
+  <block id="6b0859455ec28f3587ea3954007ce7d7" category="inline-link-macro">호스트를 최신 SnapCenter 버전으로 업그레이드</block>
+  <block id="5cc2c9cf723f9c030ee0935b1337ded5" category="list-text"><block ref="5cc2c9cf723f9c030ee0935b1337ded5" category="inline-link-macro-rx"></block></block>
+  <block id="a1d8dea10cdab017f6a1c2d770f6be65" category="list-text">SUSE Linux Enterprise Server (SLES) 15 SP7</block>
+  <block id="c91e8c6763a921eb764580dc26d685d1" category="admonition">SnapCenter 서버가 SnapCenter 저장소가 설치된 드라이브와 동일한 드라이브에 있는 경우 15GB의 여유 공간을 확보하는 것이 좋습니다.</block>
+  <block id="5547b25f8a3b9fbac53f2af4ca70e69a" category="list-text">ASP.NET Core Runtime 10.0.10 Hosting Bundle(또는 이후 버전)</block>
+  <block id="f215a2665aa7af927ef956b65cff8d31" category="list-text">PowerShell 7.6.4 이상</block>
+  <block id="b2ee912b91d69b435159c7c3f6df7f5f" category="cell">숫자</block>
+  <block id="c5381dc540506dbb210e2d300554e4cd" category="cell">방화벽</block>
+  <block id="e851b43855409623612d7992444f909b" category="cell">맞춤 설정 가능</block>
+  <block id="261addf78c7b2c961032b3dd08ba0b1f" category="cell">목적</block>
+  <block id="add3094c0a0cc5abe761cdd20b2a4f96" category="paragraph">SnapCenter 웹</block>
+  <block id="512f1cc22c3c85c38e2f820ebba92293" category="paragraph">SnapCenter 서버로 들어오는 트래픽</block>
+  <block id="8d41be68d0b888b50515906f3d17ac46" category="paragraph">SnapCenter 서버에서 열기</block>
+  <block id="20ba665f00dfa00fec5b6c6441062f96" category="paragraph">브라우저, REST, PowerShell 및 플러그인 호스트 콜백</block>
+  <block id="69ebe06092fb02b1443babe9636e4b34" category="paragraph">SnapCenter SMCore 통신</block>
+  <block id="a554621275a769fc7f2a6713da5555cc" category="paragraph">SnapCenter 서버에서 플러그인 호스트로</block>
+  <block id="32ffc49d3daf33ae3ad7639879cb33a0" category="paragraph">각 플러그인 호스트에서 인바운드 연결을 엽니다</block>
+  <block id="4174bf6ddd559ed24e8eec840278a30f" category="paragraph">SnapCenter 서버에서 SMCore(Windows) 또는 SPL(Linux/AIX)로</block>
+  <block id="c3c9f83735d650544bdfe64ecada1acb" category="paragraph">스케줄러 서비스</block>
+  <block id="c8ea7df9ac41bea6b8eb3569fc16690f" category="paragraph">SnapCenter 서버의 로컬 호스트</block>
+  <block id="f005f4cdd4434498f71939073f39ed22" category="paragraph">독립 실행형에는 해당 없음</block>
+  <block id="1e6e8a308b3fb9d3340cb3b6f0fe4b96" category="paragraph">WebApp에서 로컬 스케줄러 API로</block>
+  <block id="7eaa993723e57b3bfc99923c196e2e17" category="paragraph">RabbitMQ</block>
+  <block id="5c1be23fbc03a6e303249941362778d0" category="paragraph">TCP(AMQP)</block>
+  <block id="8cbe14f2b70a92e07763994742cb8df2" category="paragraph">127.0.0.1에 바인딩됨</block>
+  <block id="9f587d7946f049d340c39e67e050ce7d" category="paragraph">스케줄러 및 SnapCenter 메시징</block>
+  <block id="e4c59c81da46b085c9ecc552766fd774" category="paragraph">MySQL 리포지토리</block>
+  <block id="32829f211abefd3b4206c8794915a973" category="paragraph">TCP(TLS 선택 사항)</block>
+  <block id="67f1029fbaed6c872d39f2bc05f42b44" category="paragraph">SnapCenter 서버에서 MySQL로</block>
+  <block id="e476f1960fe2786c17de784e251311f7" category="paragraph">MySQL이 로컬인 경우에는 없음</block>
+  <block id="246f5989d61688567ef3d61eacec97ae" category="paragraph">아니요 (3306으로 고정됨)</block>
+  <block id="10907267e6521ac61aac00960f284566" category="paragraph">SnapCenter 리포지토리 데이터베이스</block>
+  <block id="d2887e9f03a325ba9670d6c024a13488" category="paragraph">Windows 플러그인 설치</block>
+  <block id="0810461768b0cb4a1c0c0e232f919030" category="paragraph">135, 445, 49152–65535</block>
+  <block id="b092013dc52b35bdef5d8a39ca545420" category="paragraph">SnapCenter 서버에서 Windows 플러그인 호스트로</block>
+  <block id="0862bd3af1d8b2cf1a54cdf4b2612bce" category="paragraph">푸시 설치 중 플러그인 호스트의 인바운드</block>
+  <block id="a2278709d5faf9d5cebdd7460d3af41a" category="paragraph">원격 설치를 위한 RPC, SMB 및 동적 RPC 범위</block>
+  <block id="3d25272beed98be3059a9fb317a5a942" category="paragraph">Linux 또는 AIX 플러그인 설치</block>
+  <block id="82933aa401674435c658303015f85b5e" category="paragraph">SSH(TCP)</block>
+  <block id="06d88d9f3ba5efc7f0ded7f4c9c65314" category="paragraph">플러그인 호스트의 인바운드 SSH</block>
+  <block id="620d4cc0b58456bb0eb63a2ee500a2d0" category="paragraph">SSH 포트가 변경된 경우에만</block>
+  <block id="9820a2544bcd2915d569784c11e98580" category="paragraph">푸시 설치 및 호스트 명령</block>
+  <block id="a3684897b977a9df99bf11450eb82b68" category="paragraph">Oracle 플러그인</block>
+  <block id="6f880816e53436461833ebdc2d400269" category="paragraph">Oracle 플러그인 호스트의 로컬호스트</block>
+  <block id="aed38a10aed52b09e784d91ac2c17216" category="paragraph">OCI-JDBC 원격 객체 레지스트리(1521 포트의 Oracle 리스너가 아님)</block>
+  <block id="dc7df37530a1a1f8655e0cc70d6699fa" category="paragraph">Exchange 플러그인</block>
+  <block id="c6b746a6a22f91963c0285aca4687447" category="paragraph">NET.TCP</block>
+  <block id="ddbaaeb4849f0d48a6904ac8c2b3ea93" category="paragraph">Exchange 호스트의 로컬 호스트</block>
+  <block id="437236b1ef554ac69f282434ba84d4f2" category="paragraph">SnapDrive 서비스와 NetApp VSS 공급자</block>
+  <block id="6666dcb5492518b80b8273010ebf5440" category="paragraph">NetApp 지원 플러그인(SCC)</block>
+  <block id="507d70e902360330ce5bdb64adc4ccd9" category="paragraph">플러그인 호스트의 로컬호스트</block>
+  <block id="5ed4f8a4ccdb6656f20750461b58d185" category="paragraph">SPL에서 로컬 사용자 지정 플러그인 프로세스로</block>
+  <block id="60dc3b16cd1b81d4b4f68c679b7d7bdd" category="paragraph">ONTAP 클러스터 또는 SVM</block>
+  <block id="7040aa70fcab708f77518385d367cbdf" category="paragraph">443(HTTPS), 80(HTTP)</block>
+  <block id="f5dfc193733c65c77b14fbdb1b72b560" category="paragraph">HTTPS / HTTP</block>
+  <block id="9e117ed080fa8753f6a3e0dabeb2d9b7" category="paragraph">SnapCenter 서버 및 Windows 플러그인 호스트에서 ONTAP 관리 LIF로의 아웃바운드</block>
+  <block id="4c32be4a0b4f48cdd593aef35fd69e44" category="paragraph">아웃바운드</block>
+  <block id="bd87b49b152838b2413bcb7a6bc1d5ac" category="paragraph">스토리지 추상화 계층(SAL)</block>
+  <block id="99c3422adcc71636c457828dd9605b5c" category="paragraph">SAP HANA 플러그인</block>
+  <block id="6215da76c7b99a57488f24a57ddc9951" category="paragraph">3NN13, 3NN15, 3NN41</block>
+  <block id="d7b1137217221cadb00b885fecea6220" category="paragraph">플러그인 호스트에서 HANA 호스트로</block>
+  <block id="85ef9ef5c1d0834333302db785522882" category="paragraph">플러그인 호스트에서 HANA 호스트로 들어오는 인바운드</block>
+  <block id="76c24ecd63e805194e953463b9078f19" category="paragraph">네, 인스턴스 기준입니다.</block>
+  <block id="41244caa0542e2ce1954b6a2a0ae3fb8" category="paragraph">SQL 액세스(SAP HANA SQL 테이블 참조)</block>
+  <block id="2ebab62c0776e4a8019565cdd921680b" category="paragraph">PostgreSQL 플러그인</block>
+  <block id="6da3004aa58efd67b0cbd1556532da2c" category="paragraph">PostgreSQL용 플러그인 호스트</block>
+  <block id="44cafa1af832e721b7d36e35093bf114" category="paragraph">데이터베이스 호스트의 인바운드</block>
+  <block id="9581b282e2460e8a7dfa076c912bc1bd" category="paragraph">PostgreSQL 클라이언트 연결</block>
+  <block id="4fbbbcdfcdfad5270a20167c67509f0b" category="paragraph">Active Directory</block>
+  <block id="ac15ba81645a33448f9a8b800541ad51" category="paragraph">389, 636</block>
+  <block id="2acd8e389bcde450f80b84ac2555fad5" category="paragraph">TCP(LDAP, LDAPS)</block>
+  <block id="35dd314f3bf722dc0da7dc91537ca5f8" category="paragraph">SnapCenter 서버에서 도메인 컨트롤러로</block>
+  <block id="336d5ebc5436534e61d16e63ddfca327" category="paragraph">-</block>
+  <block id="8b66f9358258abdc2c44bd4640432b91" category="paragraph">도메인 인증</block>
+  <block id="95791e38270e203a3ab47817f7e0fa10" category="paragraph">Linux SnapCenter 내부 웹</block>
+  <block id="516b38afeee70474b04881a633728b15" category="paragraph">8147</block>
+  <block id="f8ec948d9499e6eafeb11fa1937f9270" category="paragraph">Linux SnapCenter 서버의 로컬 호스트</block>
+  <block id="9f09ec051ee52b291cda069571ca3866" category="paragraph">내부 WebApp 포트(8146은 외부로 유지됨)</block>
+  <block id="15ec72da8cc048776695f4d92c34e236" category="paragraph">SMCore가 있는 경우의 Linux SPL</block>
+  <block id="0a7d7a81e8e3a20e4c34748e98ef45f6" category="paragraph">9091</block>
+  <block id="f034603b7ea6feda58a120e710f6d477" category="paragraph">SnapCenter 서버를 해당 Linux 호스트에 연결</block>
+  <block id="2b5bda5ff91cbadf3b506e0282276e5b" category="paragraph">SMCore가 존재할 때의 SPL 통신</block>
+  <block id="f218ccd27c819063b8881edc21d2b59a" category="section-title">SAP HANA SQL 포트(클라이언트 연결, 인스턴스 NN)</block>
+  <block id="04a4eac3c6c3d3b3844272c85de55e50" category="cell">포트 패턴</block>
+  <block id="6c5c56439cf330f6dcf5013f4de1f440" category="cell">인스턴스 00</block>
+  <block id="995377911599cfd18f082e71a6da2aa9" category="cell">인스턴스 01</block>
+  <block id="b7aec7c8a1f5f2f97c40b7ad43adfab5" category="paragraph">SYSTEMDB (멀티테넌트)</block>
+  <block id="45f8827ebeb142cdae8af85881797f07" category="paragraph">3NN13</block>
+  <block id="987abbb401850a3f9d10dc85a625c0c9" category="paragraph">30013</block>
+  <block id="14b9130e6dbe8185cb68fa211921a335" category="paragraph">30113</block>
+  <block id="2bb144858b447c8bc8a92153de632d20" category="paragraph">첫 번째 테넌트 또는 단일 컨테이너 데이터베이스</block>
+  <block id="28a872becf7e970dfaceb5efcd2905b2" category="paragraph">3NN15</block>
+  <block id="1772d7476f7f38debfcd459a8489217f" category="paragraph">30015</block>
+  <block id="7d822b455dfe04415f0798e0d2105a13" category="paragraph">30115</block>
+  <block id="45b9aa8d2d4682db046ff6f2eeae2e8f" category="paragraph">두 번째 테넌트</block>
+  <block id="8205a9492350b047225fc25bcd78b18b" category="paragraph">3NN41</block>
+  <block id="a83d567f09e542dbe66a7e1a9430504a" category="paragraph">30041</block>
+  <block id="55dfcb38698ba26c504d3c3db37e50a9" category="paragraph">30141</block>
+  <block id="dcf03b458a9cf216296efe59e9d1f124" category="paragraph">각 추가 테넌트</block>
+  <block id="646b8cdbe64ecb20c15dc7ec5e87a22a" category="paragraph">이전 포트 + 3</block>
+  <block id="4b453f6f4a1298fe769e0c735da3e3d6" category="paragraph">30044, 30047, …</block>
+  <block id="01b7b9d362e6b6b3e5f90278a2520d91" category="paragraph">30144, 30147, …</block>
+  <block id="4f5325f688d426b4bb5db75e84092d60" category="section-title">SAP HANA 시스템 복제(HSR) 포트, 인스턴스 NN</block>
+  <block id="8363eca16d0b222666a3d32338cd0051" category="paragraph">4NN00–4NN99</block>
+  <block id="6a3d75474965bd4e7417907d1d0425ef" category="paragraph">기본 호스트 ↔ 보조 호스트</block>
+  <block id="24d4f2104befaad447bfb6e092269bd0" category="paragraph">전체 범위가 HSR용으로 예약되어 있습니다. 두 사이트 모두에서 사용 가능해야 합니다.</block>
+  <block id="b0246353c1bfe9ce621808fa19ff0394" category="paragraph">4NN01</block>
+  <block id="2f3b538b8c606309056d896c449f0afd" category="paragraph">운영 → 보조</block>
+  <block id="ab1927065045cf83b964b0d611e77acf" category="paragraph">로그 및 데이터 전송(멀티테넌트)</block>
+  <block id="4357d49d58162e9912c748758cdfd44b" category="paragraph">4NN02</block>
+  <block id="a0972c18c43153dae33bab27fe07df7d" category="paragraph">운영 ↔ 보조</block>
+  <block id="92d871d63afcefd17b521ccca417c70c" category="paragraph">암호화되지 않은 메타데이터. <block ref="8d856fc14e7b8d0d1a4f309acc6ea3a4" prefix=" " category="inline-code"></block>에서 사용합니다.</block>
+  <block id="e2fb05aef795e64aebc95a2facbaa070" category="paragraph">4NN06</block>
+  <block id="b27c2906ee9c6397de7a511421f7e6c0" category="paragraph">암호화된 메타데이터</block>
+  <block id="85051c33f35f85fed9ac487c13998164" category="list-text">멀티테넌트 시스템의 기본 복제 포트 오프셋은 10000입니다.</block>
+  <block id="2a3e268ed4d84d82c41642c2e92bb936" category="list-text">단일 컨테이너에서 변환된 시스템은 오프셋 100을 유지하므로 인스턴스 NN+1은 양쪽 사이트 모두에서 사용 가능해야 합니다.</block>
+  <block id="6defc68917505518d8717d14a967d7cc" category="list-text">어떤 애플리케이션도 데이터베이스에 연결되어 있으면 안 됩니다. SnapCenter는 연결 여부를 확인하고, 연결이 있는 경우 복원 작업을 실패 처리합니다.</block>
+  <block id="34184a5ba2beb2758459152f80bdc626" category="list-text">어떤 애플리케이션도 데이터베이스에 연결되어 있으면 안 됩니다. SnapCenter는 연결 여부를 확인하고, 연결이 있는 경우 복원 작업을 실패 처리합니다.</block>
+  <block id="98b82e776b09757411919bb9a6f56b02" category="list-text">Windows 호스트의 기본 위치:<block ref="511c5c3fc216e319f742dfde6c03e1d8" prefix=" " category="inline-code"></block></block>
+  <block id="aa13e5b2c1f5bb41b918c26e54dbc17f" category="list-text">Linux 호스트의 기본 위치:<block ref="91d372f85b001dba79ebc4129e5acd32" prefix=" " category="inline-code"></block></block>
+  <block id="703903693011222dbab2e578509f7b4c" category="list-text">'리소스 전체 복원'을 선택하면 SnapCenter는 Single File SnapRestore(SFSR)를 사용하여 데이터베이스를 복원합니다. 볼륨은 복원되지 않으며, 자동 검색된 Db2 리소스의 경우 볼륨 복원 옵션이 제공되지 않습니다. 아래 표는 각 스토리지 유형별로 복원되는 항목을 설명합니다.</block>
+  <block id="24a99207770256d18686751d28bfb45c" category="list-text">데이터 파일은 데이터베이스 스토리지 경로, 테이블스페이스 컨테이너, 로컬 데이터베이스 디렉토리 및 데이터베이스 경로 아래에 있는 파일입니다. 활성 로그 경로, 인스턴스 홈 디렉토리 및 아카이브 로그 경로는 제외됩니다.</block>
+  <block id="5fcad56cba9b8a827adcc2112f00ba8d" category="list-text">SnapCenter는 복원 후 Db2<block ref="036f908691f2fc64aacbcdfe855afcfb" prefix=" " category="inline-code"></block> 명령을 실행하지 않으며 자동 복구는 지원되지 않습니다. 아카이브 로깅이 있는 데이터베이스의 경우 복원이 완료된 후 수동으로 <block ref="036f908691f2fc64aacbcdfe855afcfb" prefix=" " category="inline-code"></block> 실행하십시오.</block>
+  <block id="45ef6c42eba564cbbc8097ace76b8537" category="list-text">보조(미러링 또는 볼트) 백업에서 복원할 때 SnapCenter는 동일한 파일(NAS) 또는 LUN(SAN)의 SnapMirror 복원을 사용합니다.</block>
+  <block id="87e675284d9964dc1ff84e30ef686299" category="paragraph">다음 표는 스토리지 유형에 따라 SnapCenter가 자동 검색된 리소스를 완전히 복원하는 방법을 설명합니다.</block>
+  <block id="c07ee5debf5f3a3fef16c1ee5e8e4942" category="paragraph">NAS</block>
+  <block id="6e99aba7024ba975e389a4c4ba4622b3" category="paragraph">기록된 Db2 데이터 파일에 대해서만 SFSR이 수행됩니다. 볼륨 복원은 사용되지 않습니다. Db2 온라인(활성) 로그 및 아카이브 로그는 복원되지 않으므로 백업 이후에 기록된 트랜잭션은 롤포워드에 사용할 수 있습니다.</block>
+  <block id="62a0282d39568be094470486eaf70c4f" category="paragraph">SAN</block>
+  <block id="cd43f3d40e807e276915a400f0b21b6c" category="paragraph">전체 LUN의 SFSR - 데이터 파일을 포함하는 파일 시스템 뒤에 있는 모든 LUN. 데이터와 LUN을 공유하는 로그 파일을 포함하여 해당 LUN에 있는 다른 모든 항목도 복원됩니다. 로그 또는 아카이브 파일만 포함하는 파일 시스템은 복원되지 않습니다.</block>
+  <block id="3dad11a17371dc57e0a5c59d0a10dc08" category="paragraph">ONTAP 9.12.1 및 이전 버전의 경우, 복원 과정의 일환으로 SnapLock Vault 스냅샷에서 생성된 클론은 SnapLock Vault 만료 시간을 상속합니다. SnapLock 만료 시간이 지나면 스토리지 관리자는 클론을 수동으로 정리해야 합니다.</block>
+  <block id="5cf27ba0aea3d172215fd24986dd9cf4" category="paragraph">리소스가 보호되지 않은 경우 전체 상태 열에 <block ref="4aa6066b3ed6d1b995450c6c7ad4a3d8" prefix=" " category="inline-code"></block>이(가) 표시됩니다. 이는 리소스가 보호되지 않았거나 다른 사용자가 리소스를 백업했음을 의미할 수 있습니다.</block>
+  <block id="6b1eefdbadb10959dc2e93772a7c6fa7" category="list-text">복원 범위 페이지에서 *전체 리소스*를 선택하여 Db2 데이터베이스의 기록된 데이터 파일(NAS) 또는 LUN(SAN)을 복원합니다.</block>
+  <block id="99afd515eb33d890d12eada7b08e0ced" category="list-text">사전 작업 페이지에서 복원 작업 전에 실행할 사전 복원 명령을 입력합니다. 자동 검색된 리소스의 경우 마운트 해제 명령 필드가 표시되지 않습니다. 이 단계는 선택 사항입니다.</block>
+  <block id="6273773fb93133849366bb986c5daef2" category="list-text">사후 작업 페이지에서 복원 작업 후 실행할 복원 후 명령을 입력합니다. 자동 검색된 리소스의 경우 마운트 명령 필드가 표시되지 않습니다. 이 단계는 선택 사항입니다.</block>
+  <block id="15a3385230a20883f39993aab5f5e53e" category="list-text">*아카이브 로깅* SnapCenter는 데이터베이스를<block ref="72a92ae9c1d172cdda196686278fbfc6" prefix=" " category="inline-code"></block>(으)로 초기화하고<block ref="8c9160eca049cfed45d6d2beb9eb6ba9" prefix=" " category="inline-code"></block> 상태를 유지합니다. SnapCenter는 초기화 후 롤포워드 상태를 확인합니다. 상태가<block ref="8c9160eca049cfed45d6d2beb9eb6ba9" prefix=" " category="inline-code"></block>도<block ref="168e7e479deb402a672eed4f81e18609" prefix=" " category="inline-code"></block>도 아닌 경우 복원 작업이 실패합니다. 수동으로<block ref="72de893119059000c1c62b0818e118af" prefix=" " category="inline-code"></block>을(를) 실행하거나 특정 시점으로 롤포워드하십시오. NAS에서는 로그가 덮어쓰이지 않으므로 로그의 끝으로 롤포워드할 수 있습니다.</block>
+  <block id="3ad4d769ad183f54589adeb868373586" category="list-text">*순환 로깅* SnapCenter는 데이터베이스를 <block ref="46b8744c6bc840d2cb241fa165f3e204" prefix=" " category="inline-code"></block>(으)로 초기화하므로 롤포워드가 필요하지 않습니다.</block>
+  <block id="ffeeeafcae8bb9685c5f1d82543d38a8" category="list-text">수동으로 추가된 리소스의 경우 SnapCenter는 복원 중에 Db2 명령을 실행하지 않습니다. 데이터베이스 연결을 확인하거나 <block ref="036f908691f2fc64aacbcdfe855afcfb" prefix=" " category="inline-code"></block>을(를) 실행하지 않습니다.</block>
+  <block id="d342fb65d6cc8a222ea2a861ba894f77" category="list-text">볼륨 되돌리기는 기본 백업에서 복원할 때만 사용됩니다. Linux 및 AIX 호스트에서 보조(미러링 또는 볼트된) 백업에서 SAN 리소스를 복원할 때 SnapCenter는 LUN에 대한 SnapMirror 복원을 사용합니다.</block>
+  <block id="e897c97a261ac90b61242b8bf9750afa" category="paragraph">다음 표는 스토리지 유형에 따라 SnapCenter가 기본 백업에서 수동으로 추가된 리소스를 완전히 복원하는 방법을 설명합니다.</block>
+  <block id="0ab7024f7e9d2c84d9d08a5968bdd048" category="paragraph">볼륨 복원(볼륨 SnapRestore), SnapCenter가 볼륨의 파일을 알지 못하기 때문입니다.</block>
+  <block id="1c1e3997ce0b467fead6d0471ab48b08" category="paragraph">전체 LUN에 대한 SFSR이 수행됩니다. 해당 LUN에 있는 다른 모든 항목도 복원됩니다.</block>
+  <block id="088c4f2668990e38b1166bbc5ce5026c" category="list-text">복원 범위 페이지에서 *전체 리소스*를 선택하여 Db2 데이터베이스의 구성된 모든 데이터 볼륨(NAS) 또는 LUN(SAN)을 복원합니다.</block>
+  <block id="d87588f15e5d493a11b6223302a4c7cf" category="paragraph">리소스에 볼륨이나 큐트리가 포함된 경우, 해당 볼륨이나 큐트리에서 복원을 위해 선택한 스냅샷 이후에 생성된 스냅샷은 삭제되며 복구할 수 없습니다. 또한 동일한 볼륨이나 큐트리에 다른 리소스가 호스팅되어 있는 경우 해당 리소스도 삭제됩니다.</block>
+  <block id="7cd525f548c14ec0a0d1621cc407685d" category="list-text">복원할 볼륨, qtree 또는 LUN을 선택하십시오.</block>
+  <block id="1c2e3a6b97aafddbd83d9e569fccca28" category="paragraph">SnapCenter는 복원된 데이터베이스를 초기화하거나 수동으로 추가된 리소스에 대한 롤포워드를 실행하지 않습니다.</block>
+  <block id="6444a5cd1c34698c329d8053b998f60a" category="summary">업그레이드 노트에는 더 이상 사용되지 않는 기능을 포함하여 제품의 이전 릴리스와 이번 릴리스 간의 새로운 요구 사항 및 지원 변경 사항이 설명되어 있습니다. 새 릴리스로 업그레이드하기 전에 이 정보를 주의 깊게 검토하십시오.</block>
+  <block id="1d5c7cdcb8cf182d3112b031c2e9011b" category="doc">호스트를 최신 SnapCenter 버전으로 업그레이드하십시오</block>
+  <block id="03dab3d4997e8be7b6b410123fd6c057" category="paragraph">SnapCenter 6.2.3은 최신 Java, .NET 및 PowerShell 버전을 SnapCenter 서버와 플러그인을 업그레이드할 모든 호스트에 요구합니다. 해당 버전을 먼저 설치하고 기존 버전은 그대로 두십시오. SnapCenter 서버와 해당 호스트의 모든 플러그인이 성공적으로 업그레이드된 후에만 이전 Java 또는 .NET 버전을 제거하십시오.</block>
+  <block id="aa966aab59ffcf4e0040432864c271f9" category="paragraph">이전 Java 및 .NET 버전을 새 버전과 함께 설치된 상태로 유지해도 <block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>가 Java 17을 가리키는 경우 SnapCenter에는 영향을 미치지 않습니다.</block>
+  <block id="9885ab87d8cc7846a72a733f0490b11e" category="inline-link-macro">SnapCenter 업그레이드 참고 사항</block>
+  <block id="5c23ad9f97e15ffb4ccc4ebb63c7d2b3" category="list-text">필수 구성 요소를 변경하기 전에 <block ref="343d772867902e685fb23a548c42c00a" category="inline-link-macro-rx"></block>을(를) 검토하고 지원되는 업그레이드 경로를 확인하십시오. SnapCenter 6.0 이하 버전을 실행 중인 경우, 이 절차를 따르기 전에 먼저 6.1P3으로 업그레이드하십시오.</block>
+  <block id="8c9963c2cd7fab68a34ee4c78cecdb3d" category="list-text">SnapCenter 6.2.3 릴리스 노트를 읽고 서버 및 플러그인 호스트에 필요한 정확한 Java, .NET 및 PowerShell 버전을 확인하십시오.</block>
+  <block id="52091dd9676234ef5647cd5688dd0d06" category="list-text">SnapCenter 서버와 각 Windows 또는 Linux 플러그인 호스트를 포함하여 업그레이드될 모든 호스트를 기록해 두십시오.</block>
+  <block id="2117900ed4716c3898ff81e09c27615d" category="list-text">유지보수 윈도우를 예약하십시오. 필수 조건을 변경하거나 업그레이드를 시작하기 전에 실행 중인 백업, 복원, 복제 및 검증 작업을 일시 중지하거나 완료하십시오.</block>
+  <block id="798c6409965a137fb881c8602155488c" category="list-text">SnapCenter 저장소를 백업하고 복원할 수 있는지 확인하십시오. 각 호스트의 현재 SnapCenter 서버 버전과 플러그인 버전을 기록하십시오.</block>
+  <block id="ff9ed5ce6aa660fa7e224bb34e32ec73" category="list-text">업그레이드에 사용되는 계정에 시스템 환경 변수를 설정하고 각 호스트에 소프트웨어를 설치할 수 있는 권한이 있는지 확인하십시오.</block>
+  <block id="c8228511ec31e19a22483241ba433ff2" category="section-title">필요한 런타임을 설치하십시오</block>
+  <block id="664243aba0ddc092e9156c2d5fdf2227" category="paragraph">플러그인을 업그레이드하기 전에 SnapCenter 서버와 각 플러그인 호스트에 새 버전을 설치하십시오. 현재 설치된 Java 및 .NET은 그대로 두십시오.</block>
+  <block id="48a8bdd05c843c0e7162faea11a365be" category="list-text">SnapCenter 6.2.3에 필요한 Java 17 빌드를 설치하십시오.</block>
+  <block id="ac53d008bb4a63eb22c780c71952a3e9" category="list-text">해당 호스트에 필요한 .NET 또는 ASP.NET Core 호스팅 번들을 설치하십시오.</block>
+  <block id="c00d205917f1a1c4f2f15e6e6ce63e7e" category="list-text">해당 호스트에 필요한 PowerShell 7 버전을 설치하십시오. PowerShell 7은 Windows PowerShell 5.1과 함께 설치됩니다.</block>
+  <block id="d2dccff5091f47aad21f28c9a47cf75b" category="list-text">설치 프로그램을 완료하고 요청된 재시작을 허용하십시오. 재시작이 필요한 경우, 계속 진행하기 전에 호스트를 재시작하십시오.</block>
+  <block id="41bd7bb95fa32bd7fe160dfaa945f511" category="section-title">JAVA_HOME을 Java 17로 설정하세요</block>
+  <block id="454784dc82eb06ee6d7bd7446dff5817" category="paragraph">Java 17을 설치한다고 해서 SnapCenter가 이를 사용하도록 자동으로 구성되는 것은 아닙니다. 이전 버전의 Java가 여전히 설치되어 있는 경우, SnapCenter가 Java 17을 사용하도록 <block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>을(를) 시스템 환경 변수로 명시적으로 설정해야 합니다.</block>
+  <block id="786ff8d593f8260682a9ee8d0739a6f9" category="list-text">SnapCenter 서비스에서 인식할 수 있도록<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>을 시스템 환경 변수로 설정하십시오. 사용자 전용 변수로는 충분하지 않습니다.</block>
+  <block id="02d8693b8c802c00af4f78808ef1bf18" category="list-text">값을 Java 17 설치 디렉토리로 설정하십시오. <block ref="c1111bd512b29e821b120b86446026b8" prefix=" " category="inline-code"></block> 폴더가 아닌 홈 디렉토리를 사용하십시오.</block>
+  <block id="bfce54a4b28e193e321c12c665537969" category="list-text">. Linux 플러그인 호스트에서 동일한 시스템 전체<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>를 Java 17 홈 디렉토리로 설정합니다. <block ref="67fd6626746698a2f1cbe30c8529092f" prefix=" " category="inline-code"></block>가<block ref="a2571c15ba964fcf620620cab9968093" prefix=" " category="inline-code"></block>에 구성된 경우 해당 파일의<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>도 Java 17 디렉토리로 업데이트합니다. SPL을 재시작한 후 이전 런타임을 제거하기 전에 구성된 Java 경로가 Java 17을 가리키는지 확인합니다.</block>
+  <block id="c0c9094ff56f0df08cfc22ce3bf8744c" category="list-text">시스템<block ref="5ffb5f0d0de78321df46fc7c93ca64a3" prefix=" " category="inline-code"></block>에 <block ref="2d74be0b7ff22584250ae9429ccc097d" prefix=" " category="inline-code"></block>(Windows) 또는 <block ref="acb8c1c0d5ce99aa9573a051d70a5dce" prefix=" " category="inline-code"></block>(Linux)가 포함되어 있는지 확인하십시오.</block>
+  <block id="ff561362627832cded420b5f0f740985" category="list-text">업데이트된 변수가 로드되도록 새 명령 프롬프트를 열거나 다시 로그인하십시오. 새 세션에서 다음 사항을 확인하십시오.</block>
+  <block id="9d959c58b6af4afdb4e8513797730471" category="list-text"><block ref="5d7f69486483ec9123c78fb391309819" prefix="" category="inline-code"></block> Java 17을 표시합니다.</block>
+  <block id="f5de5c3ce3e9c3f5307acf1bdb0f7709" category="list-text"><block ref="817de86f7778a1c324a9feac13f6a3b4" prefix="" category="inline-code"></block> (Windows) 또는 <block ref="8495bac536b4851cd23a13ac21f76d7f" prefix=" " category="inline-code"></block> (Linux)에서 Java 17 디렉터리가 표시됩니다.</block>
+  <block id="7f5636d1b22cfae5455cecd06312c354" category="list-text">해당 설치 프로그램에 적합한 명령(예: <block ref="4a34b65170bef7a6295e1e1a3cf81c99" prefix=" " category="inline-code"></block> 및 <block ref="14723a6ed1d275d4db2ce5d528acf6e3" prefix=" " category="inline-code"></block>)을 사용하여 .NET 호스팅 번들 및 PowerShell 버전을 확인하십시오.</block>
+  <block id="76818f2b4d7d65e4b0ddd8e2d266e10d" category="list-text"><block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> 변경 후에는 SnapCenter 서비스를 다시 시작하거나 호스트를 다시 시작하여 서비스가 새 값을 사용하도록 하십시오. 플러그인 업그레이드를 시작하기 전에 이 작업을 수행하십시오.</block>
+  <block id="fd816ead8beec40c52865f2fba8c39d4" category="section-title">SnapCenter를 업그레이드한 후 플러그인을 업그레이드하십시오.</block>
+  <block id="77272487d5f9c69c9b28053bb35feee9" category="list-text">SnapCenter 서버를 6.2.3 버전으로 업그레이드하고 서버가 정상적으로 작동하며 웹 인터페이스에 접속할 수 있는지 확인하십시오.</block>
+  <block id="e757b127c5b16b8398512d0c87afe4f1" category="list-text">SnapCenter 서버에서 각 호스트의 플러그인을 업그레이드하십시오. 작업 모니터에서 각 플러그인 업그레이드 작업이 성공적으로 완료될 때까지 기다리십시오.</block>
+  <block id="0885c1a6360ca5c613e39c41bf155ce0" category="list-text">각 호스트에 플러그인 버전이 6.2.3으로 표시되고 호스트 연결이 활성화되어 있는지 확인하십시오.</block>
+  <block id="ca33b99f5ef5c505dacf25ef4ed2cef3" category="list-text">이전 런타임을 제거하기 전에 대표 리소스에 대해 간단한 작업(예: 검색 또는 소규모 백업)을 실행하십시오.</block>
+  <block id="762afebef2e27e357bc6d5bd2bae1e16" category="section-title">업그레이드가 완료된 후에만 이전 버전의 Java 및 .NET을 제거하십시오.</block>
+  <block id="e35539ec934f05beb2366c44f5717be8" category="list-text">호스트에 대해 다음 두 가지 조건이 모두 충족된 후에만 이전 Java 또는 .NET 버전을 제거하십시오:</block>
+  <block id="e480779a885321f773bb934a60da1e77" category="list-text">SnapCenter 서버 버전은 6.2.3입니다.</block>
+  <block id="524ba29e35b7b2819effaf37908f302d" category="list-text">해당 호스트의 모든 SnapCenter 플러그인이 업그레이드되었으며 업그레이드 작업이 성공적으로 완료되었습니다.</block>
+  <block id="beb24ef57dab72f6d8c9ec579a416ebf" category="paragraph">플러그인을 업그레이드하기 전에 Java 또는 .NET을 제거하면 플러그인 업그레이드가 실패하거나 플러그인 설치가 사용 불가능해질 수 있습니다.</block>
+  <block id="b21f9a199ca3866e36d275d35dc4968c" category="list-text">업그레이드가 성공적으로 완료되면 다음 중 하나를 선택할 수 있습니다.</block>
+  <block id="cd76f71e33693a6b11c8477941616056" category="list-text">기존에 설치된 Java 및 .NET을 그대로 두십시오. <block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>이 Java 17을 가리키는 동안에는 병렬 설치가 SnapCenter에 영향을 미치지 않습니다.</block>
+  <block id="d492ca022afe06920d77d52094d30600" category="list-text">호스트의 다른 애플리케이션에서 Java 및 .NET을 필요로 하지 않는 경우 기존 Java 및 .NET을 제거하십시오.</block>
+  <block id="864a8bb0d39d7962a89fd319f93f206e" category="list-text">이전 버전의 Java를 제거하는 경우:</block>
+  <block id="7ff746320fdf9b66002f903a5f4abbad" category="list-text"><block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> 및 <block ref="5ffb5f0d0de78321df46fc7c93ca64a3" prefix=" " category="inline-code"></block>가 Java 17을 가리키는지 확인하십시오.</block>
+  <block id="4a4d3a755fb92ccd577aeb8e4a05c9f4" category="list-text">새 세션을 열고 <block ref="5d7f69486483ec9123c78fb391309819" prefix=" " category="inline-code"></block>에 Java 17이 표시되는지 확인하십시오.</block>
+  <block id="9262d04d84f11018853ee909c87d7560" category="list-text">SnapCenter 서비스 또는 호스트를 재시작하고 호스트와 플러그인이 여전히 실행 중인지 확인하십시오.</block>
+  <block id="3b2fa92c5d8508f06b372f44e4bd2a72" category="list-text">실행<block ref="e1d13fb4d5618327c70e64736001f7a7" prefix=" " category="inline-code"></block></block>
+  <block id="59f1970a8d897357b7a0ca480c8b9bcc" category="summary">SnapCenter 플러그인을 SnapCenter에서 업그레이드하거나, 플러그인 버전을 변경하지 않고 플러그인 호스트에서 Java, .NET 또는 PowerShell 구성 요소만 업그레이드하십시오.</block>
+  <block id="2600faca45dc4d78ace476526c7099bc" category="doc">SnapCenter 플러그인 및 호스트 업그레이드</block>
+  <block id="17a283fddf071ba7e583e3e84fbd2688" category="paragraph">SnapCenter에서 SnapCenter 플러그인을 업그레이드하거나, 플러그인 버전을 변경하지 않고 호스트의 Java, .NET 또는 PowerShell 구성 요소만 업그레이드할 수 있습니다. 환경에 맞는 옵션을 선택하고 시작하기 전에 호스트를 유지보수 모드로 전환하십시오.</block>
+  <block id="d89ac3d097eef8405acf23c4a87c29b1" category="cell">사용 시점</block>
+  <block id="071005ebf026a42be5ab8b09eac8078a" category="cell">서비스를 수동으로 중지하고 시작하시나요?</block>
+  <block id="128c221162f6d017ffd6bee33415b427" category="cell">SnapCenter에서 플러그인 업그레이드</block>
+  <block id="53d66e95ae3a743ae65d6e59fd6e00d9" category="cell">SnapCenter 사용자 인터페이스를 사용하여 플러그인을 업그레이드합니다.</block>
+  <block id="3697ea5fde4e3ccd25964a5c6d8b6aef" category="cell">아니요. SnapCenter가 서비스를 중지하고 시작합니다.</block>
+  <block id="7711479995a4b3847a5dfed07850445d" category="cell">구성 요소만 업그레이드</block>
+  <block id="1f3a2e725378ac4d923f5ba60c8c7c94" category="cell">Java, .NET 또는 PowerShell만 변경합니다(예를 들어, CVE를 해결하기 위해). 플러그인 버전은 그대로 유지됩니다.</block>
+  <block id="20de22acd37747e56d4f3895fcab05ad" category="cell">네. 서비스를 중지했다가 다시 시작해야 합니다.</block>
+  <block id="1e71e13447a0ec76c5939fad6edb62d1" category="admonition">호스트가 새 버전에서 정상적으로 작동하는지 확인할 때까지 이전 버전의 Java, .NET 및 PowerShell을 설치된 상태로 유지하십시오.</block>
+  <block id="30c43ff7a87c7f53982a95048633830b" category="list-text">영향을 받는 모든 호스트를 유지보수 모드로 전환하십시오.</block>
+  <block id="126079cdfbd7700a4d416fdae6bcdc7a" category="list-text">플러그인 업그레이드 전에 필요한 준비 작업을 진행하십시오(기존 버전을 아직 제거하지 말고 나란히 설치하십시오):</block>
+  <block id="60e1a32f311ac4471140a3724dcfaf15" category="list-text">Java 17 — <block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>을(를) Java 17로 설정하고, <block ref="5d7f69486483ec9123c78fb391309819" prefix=" " category="inline-code"></block> 명령이 버전을 17로 표시하는지 확인하십시오(Windows에서 레지스트리 기본값이 여전히 Java 11인 경우 Java 17이 설치되어 있어도 업그레이드가 실패할 수 있습니다).</block>
+  <block id="dc185c419beeb3d8e580c1c3821e49e0" category="list-text">.NET andPowerShell(귀하의 SnapCenter 릴리스에서 요구하는 경우)</block>
+  <block id="aaf604df2f9a8f107f38e03b6521e9e1" category="list-text">SnapCenter에서 호스트의 플러그인을 업그레이드하십시오.</block>
+  <block id="d5310d8e04afe6f1a473262e4630999c" category="list-text">SnapCenter에서 호스트와 서비스가 정상인지 확인하십시오.</block>
+  <block id="b32e387973c9eeedae946174f392ecca" category="list-text">호스트의 다른 애플리케이션에서 필요로 하지 않는 이전 버전의 Java, .NET 및 PowerShell을 제거하십시오.</block>
+  <block id="f06e371a6d09e22525cf863d4ddcbf6f" category="list-text">호스트를 유지보수 모드에서 해제합니다.</block>
+  <block id="598be1aa0cbab0d820664eac0f68e415" category="list-text">SnapCenter Plug-in Loader (SPL), SnapCenter Plug-in Creator (SCC) 또는<block ref="18f822cb4ac51296ad9cf971966d1680" prefix=" " category="inline-code"></block> 서비스를 수동으로 중지하거나<block ref="38454b595d69ee95240504d774a77950" prefix=" " category="inline-code"></block>를 사용할 필요가 없습니다.</block>
+  <block id="939adfe9027ea6b0fc568dc7fc5fcdd8" category="list-text">SnapCenter 플러그인 업그레이드는 서비스를 자동으로 중지하고 다시 시작합니다.</block>
+  <block id="38041b2bbcc4047ec002700a946bcc94" category="list-text">호스트가 올바르게 준비되지 않은 경우(예: 잘못된 Java 버전 또는 <block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>), 업그레이드가 실패하거나 업그레이드 후 서비스가 시작되지 않을 수 있습니다.</block>
+  <block id="735ec8d3bd138344d8a6fc209799fbd8" category="section-title">구성 요소만 업그레이드 (플러그인 업그레이드 제외)</block>
+  <block id="dbe5322ab5460a0de12a972e8b9a8eb0" category="inline-xref">업그레이드 전에 서비스 중지</block>
+  <block id="5a8b4adf5df57dcec12e6d2000ed9736" category="list-text"><block ref="2e1d8f7409435321e19bf76493a31c65" category="inline-xref-macro-rx"></block>에 설명된 대로 SnapCenter 플러그인 서비스를 중지하십시오.</block>
+  <block id="3be908dcbb726b77cc2296a196a40047" category="list-text">중지 프로세스가 정리하지 못한 경우 오래된 프로세스를 지웁니다.</block>
+  <block id="f3b3edfa44d13727326a0af160424c47" category="list-text">새로운 Java, .NET 및 PowerShell 버전을 설치하고 필요에 따라 구성을 업데이트하십시오(예: 설정<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>).</block>
+  <block id="7323dc12a1baf493a503a02d36d29ee7" category="inline-xref">업그레이드 후 서비스 시작</block>
+  <block id="4a429e341e07436c9750af4ee121b83e" category="list-text"><block ref="ad1e8d7f32fd86caba8bdcc70494b3bd" category="inline-xref-macro-rx"></block>에 설명된 대로 SnapCenter 플러그인 서비스를 시작하십시오.</block>
+  <block id="71f96ec21180c55874e5c8c91bb41b29" category="list-text">SnapCenter에서 호스트 상태 및 서비스를 확인합니다.</block>
+  <block id="99985a97ec24a95d68c499358f04e332" category="paragraph">새 Java, .NET 또는 PowerShell 버전을 설치하기 전에 호스트에서 SnapCenter 플러그인 서비스를 중지하십시오.</block>
+  <block id="4937a0e1c0fabc4ca77c693867731b33" category="list-title">Linux 및 AIX 호스트용 단계</block>
+  <block id="a49ffeffe2de7fe4ff6c9c6647cc9dae" category="list-text">플러그인 호스트에서 다음 명령을 실행하십시오:</block>
+  <block id="8b8bde2284f597ece28d2759da23f417" category="list-text"><block ref="1f078f96cea31a6759c1846af15d3d8d" prefix="" category="inline-code"></block></block>
+  <block id="efb5e12d5fca520a10e9059df526f1c1" category="list-text"><block ref="74dc2fa4ba2ef27f19badbdc31b37c14" prefix="" category="inline-code"></block></block>
+  <block id="084c9a3147b1118399015b356fb20004" category="list-text"><block ref="7dcf7f278a1d9db8f813989cd06422fd" prefix=" " category="inline-code"></block>을(를) 실행하여 남아 있는 SnapCenter 프로세스를 확인하십시오.</block>
+  <block id="2f9aa320c423bd40f1a08e8b1b328835" category="list-text">오래된 프로세스가 남아 있는 경우 다음 명령을 실행하십시오:</block>
+  <block id="d29262a2f1cdda9b52f5ac835a1f0fb1" category="list-text"><block ref="6aa2e992d618c1b783590ce1f8eab86c" prefix="" category="inline-code"></block></block>
+  <block id="58f1babc11c5eed84fd2f45438ade90d" category="list-text"><block ref="5c808eac0030588ca9814882db082da1" prefix="" category="inline-code"></block></block>
+  <block id="3ef82bc5b15503bb3819af4b142e5836" category="list-text"><block ref="f3c68967ea6a068448d9d5fd80aa945c" prefix="" category="inline-code"></block></block>
+  <block id="195b80aa8908c4dd4182feb97922f1ce" category="list-text">계속 진행하기 전에 SnapCenter 프로세스가 남아 있지 않은지 <block ref="7dcf7f278a1d9db8f813989cd06422fd" prefix=" " category="inline-code"></block>을(를) 다시 실행하여 확인하십시오.</block>
+  <block id="2f8f086f0313278bab65d50853ce0452" category="list-title">Windows 호스트용 단계</block>
+  <block id="d1c3713af2c3ba9e9d6e40a73f4cf6d4" category="list-text">플러그인 호스트의 PowerShell에서 다음을 실행합니다<block ref="c16dd7c6f043e2672cf87a673ee60f66" prefix=" " category="inline-code"></block>.</block>
+  <block id="9099a8a88fa42ff5cfbabc95bc87756c" category="list-text">서비스가 중지되었는지 확인하십시오.</block>
+  <block id="baf4df4e9fd2bfafece0aedbf285aa87" category="list-text">계속하기 전에 남아 있는 Java 및 에이전트 프로세스를 모두 중지하십시오.</block>
+  <block id="745e8103e0dc12fa740e7724da222606" category="paragraph">새로운 Java, .NET 또는 PowerShell 버전을 설치하고 구성한 후 호스트에서 SnapCenter 플러그인 서비스를 시작하십시오.</block>
+  <block id="36a8f7df592e7ccdd1ad8ef4a4c21cb4" category="list-text"><block ref="86259fd6144ebe11c219344510b5595d" prefix="" category="inline-code"></block></block>
+  <block id="a89322233b692d63beaf327c1a6f3ebe" category="list-text"><block ref="14e623426a42ebe39f17a8023ca9d17a" prefix="" category="inline-code"></block></block>
+  <block id="b8ca182feb379a62e329c980037908f0" category="list-text">플러그인 호스트의 PowerShell에서 실행합니다<block ref="45319c3213f5bdc9039c7362649e2a60" prefix=" " category="inline-code"></block>.</block>
+  <block id="fe4f4e2f67179ac940fb0d3134165538" category="section-title">프로세스 체크리스트</block>
+  <block id="300131eea510ebc514da9ee63e30a589" category="open-title">플러그인 업그레이드</block>
+  <block id="2f4eebb3cc0c81012fd198ece017a004" category="list-text">호스트를 유지보수 모드로 전환하십시오.</block>
+  <block id="d1d8726a1e8342319581aa5627ab7641" category="list-text">필수 구성 요소를 함께 설치하십시오. <block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>이(가) 설정된 Java 17, 그리고 필요에 따라 .NET 및 PowerShell을 설치합니다.</block>
+  <block id="8475e6708bd69cae27bbd9c45ebe22a5" category="list-text">SnapCenter에서 플러그인을 업그레이드합니다.</block>
+  <block id="bab7897d2da9fb205a435f6702719c65" category="list-text">호스트와 서비스가 정상적으로 작동하는지 확인하십시오.</block>
+  <block id="e571c527df2a8fbcf499d5ec2af3c052" category="list-text">호스트를 유지 관리 모드에서 해제하십시오.</block>
+  <block id="4e889913b205f0aac532d7d3b47fce02" category="list-text">서비스를 중지하고 사용하지 않는 프로세스를 정리합니다(필요한 경우 Linux 및 AIX에서 <block ref="38454b595d69ee95240504d774a77950" prefix=" " category="inline-code"></block> 사용).</block>
+  <block id="fe663f220148211ac0863539ec8ee20e" category="list-text">새로운 Java, .NET 및 PowerShell 버전을 설치하고 구성을 업데이트하십시오.</block>
+  <block id="877ec57b841b517364c08cfbb0d2f37b" category="list-text">서비스를 시작하세요.</block>
+  <block id="1e96c55d8f46e85492bf765d692d00d4" category="list-text">사용할 .NET 및 PowerShell 버전은 최신 <block ref="c12c01bc09a3f61e41d7f2a98eb13862" category="inline-link-macro-rx"></block>에 명시되어 있습니다.</block>
+  <block id="c9fd4d77bd3a24e6cb696e04175300d4" category="list-text">플러그인 업그레이드의 경우 대상 SnapCenter 릴리스에서 지원하는 Java 버전을 사용하십시오. 구성 요소만 업그레이드하는 경우 설치된 릴리스에서 지원하는 Java 버전을 사용하십시오. SnapCenter 6.2.1 이상 버전은 Java 17이 필요하고, SnapCenter 6.2 이하 버전은 Java 11이 필요합니다.</block>
+  <block id="6e4038762f1e57c2f59337c54c7ec629" category="list-text">사이트 설치 경로가 <block ref="ad6569b575c0a3830082f4336038186a" prefix=" " category="inline-code"></block>과(와) 다른 경우 해당 경로를 사용하십시오.</block>
+  <block id="cdb508c5003a271ccfca09ba1d27ea95" category="sidebar">호스트를 최신 SnapCenter 버전으로 업그레이드</block>
 </blocks>
