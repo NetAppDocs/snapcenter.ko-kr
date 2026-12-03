@@ -7,7 +7,7 @@ summary: SnapCenter 플러그인을 SnapCenter에서 업그레이드하거나, �
 = SnapCenter 플러그인 및 호스트 업그레이드
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: ../media/
 
 
 [role="lead"]

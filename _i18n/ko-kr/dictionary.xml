@@ -3540,24 +3540,14 @@
   <block id="f0328f4bbf4f6731b30cee2c8cf43fbe" category="list-text">SnapCenter GUI를 사용하는 것 외에도 PowerShell cmdlet을 사용하여 작업을 취소할 수 있습니다.</block>
   <block id="fc62bcd97b198f575c1a4245110155ad" category="paragraph">작업이 취소되고 리소스가 이전 상태로 돌아갑니다. 취소한 작업이 취소 또는 실행 상태에서 응답하지 않는 경우 백업 작업을 강제로 중지하려면 Cancel-SmJob-jobid &lt;int&gt;-Force" cmdlet을 실행해야 합니다.</block>
   <block id="06efaedb12cf6d7a7aa6bcea7d53a166" category="paragraph">SnapCenter는 7-Mode에서 작동하는 Data ONTAP를 지원하지 않습니다. 7-Mode 전환 툴을 사용하면 7-Mode에서 운영되는 Data ONTAP을 실행하는 시스템에 저장된 데이터와 구성을 ONTAP 시스템으로 마이그레이션할 수 있습니다.</block>
-  <block id="2fd9111fd14738ba180065d2a1781ed9" category="summary">Microsoft SQL Server 백업용 SnapCenter 플러그인에서 SQL Server 데이터베이스를 복원하기 전에 몇 가지 요구 사항이 충족되는지 확인해야 합니다.</block>
   <block id="818095849ac39056a1077a0f3a155684" category="doc">데이터베이스 복원 요구 사항</block>
   <block id="20b078430559b42b4240a3017f788a65" category="list-text">데이터베이스를 복구하려면 대상 SQL Server 인스턴스가 온라인 상태이고 실행 중이어야 합니다.</block>
   <block id="b094182973618384d34ac408ccdbc260" category="paragraph">이는 사용자 데이터베이스 복원 작업과 시스템 데이터베이스 복원 작업 모두에 적용됩니다.</block>
   <block id="5afa882e6a333b1496afa5fc5891607c" category="list-text">원격 관리 또는 원격 검증 서버에서 예약된 작업을 포함하여 복원하려는 SQL Server 데이터에 대해 실행되도록 예약된 SnapCenter 작업을 비활성화해야 합니다.</block>
   <block id="b4f1a9d0380d9a08988b6963b049898a" category="list-text">시스템 데이터베이스가 작동하지 않는 경우 먼저 SQL Server 유틸리티를 사용하여 시스템 데이터베이스를 재구성해야 합니다.</block>
   <block id="4ce23d0c0ae4ca620e8cbe0ec1fb9ae9" category="list-text">플러그인을 설치하는 경우 다른 역할에 대한 사용 권한을 부여하여 AG(Availability Group) 백업을 복원해야 합니다.</block>
-  <block id="9de6eb051d7d5901e06a3ea818c92b79" category="paragraph">다음 조건 중 하나가 충족되면 AG 복원이 실패합니다.</block>
-  <block id="2a119758ae086d8d32eaa4646e0ef9da" category="list-text">RBAC 사용자가 플러그인을 설치하고 관리자가 AG 백업을 복원하려고 할 경우</block>
-  <block id="7a86c31942118e0dffd4bc26f32d17d3" category="list-text">관리자가 플러그인을 설치하고 RBAC 사용자가 AG 백업을 복원하려고 하면</block>
   <block id="b9bcad05f774685d204d175d4a71a9a0" category="list-text">사용자 지정 로그 디렉토리 백업을 대체 호스트로 복원하는 경우 SnapCenter 서버 및 플러그인 호스트에 동일한 SnapCenter 버전이 설치되어 있어야 합니다.</block>
-  <block id="f2ed827e29c57bcbd9e8bc612f8307f2" category="list-text">Microsoft 핫픽스 KB2887595를 설치해야 합니다. KB2887595에 대한 자세한 내용은 Microsoft 지원 사이트 를 참조하십시오.</block>
-  <block id="834a032ae363b3b656aaeecb6f1b7c3e" category="inline-link">Microsoft 지원 문서 2887595: Windows RT 8.1, Windows 8.1, Windows Server 2012 R2 업데이트 롤업: 2013년 11월</block>
-  <block id="145ee2da76e280f3ab74f8e48a4f6229" category="paragraph"><block ref="145ee2da76e280f3ab74f8e48a4f6229" category="inline-link-rx"></block></block>
-  <block id="3a398ade5cc2db068632e3780c5f9812" category="list-text">리소스 그룹 또는 데이터베이스를 백업해야 합니다.</block>
   <block id="9ab48724fd891b73fc67de8664319345" category="list-text">데이터베이스를 복구하기 전에 모든 백업 및 클론 작업을 중지해야 합니다.</block>
-  <block id="10344402be0db5fed4bdb763360d91a4" category="list-text">데이터베이스 크기가 테라바이트(TB)인 경우 복원 작업 시간이 초과될 수 있습니다.</block>
-  <block id="67758aec18021f6235b6a5ed9330f493" category="paragraph">데이터베이스가 온라인 상태일 때 복원하려면 복원 페이지에서 온라인 복원 옵션을 활성화해야 합니다.</block>
   <block id="9b0be6917dcf31005f3dc2e8b09de8b9" category="summary">SnapCenter는 백업을 생성한 후 즉시 백업을 확인할 수 있지만 그렇게 하면 백업 작업을 완료하는 데 필요한 시간이 크게 늘어나고 리소스가 많이 소모됩니다. 따라서 거의 항상 별도의 작업에서 나중에 검증을 예약하는 것이 가장 좋습니다. 예를 들어 오후 5시에 데이터베이스를 백업할 수 있습니다 매일 오후 6시에 1시간 후에 확인을 수행하도록 예약할 수 있습니다</block>
   <block id="3886123ab212d4db926aac7f7fc924c0" category="doc">검증 작업을 예약하는 시기</block>
   <block id="697bc0ecd4b925fb05263cb0e73eb0c1" category="paragraph">이와 같은 이유로 백업을 수행할 때마다 백업 검증을 실행할 필요는 없습니다. 일반적으로 정기적인 확인 작업을 수행하지만 간격이 짧아 백업의 무결성을 보장할 수 있습니다. 단일 검증 작업으로 여러 백업을 동시에 확인할 수 있습니다.</block>
@@ -6112,7 +6102,6 @@
   <block id="49e317595cf8eea53ae1d965b4173dbc" category="list-text">플러그인 설치 및 제거 권한이 있는 역할(예: SnapCenter 관리자 역할)에 할당된 사용자여야 합니다.</block>
   <block id="fb6661786b7d5b1cfb5df7ffe94a3009" category="paragraph">타사 백업 스케줄은 SnapCenter 백업 스케줄과 겹치는 경우 지원되지 않습니다. 스케줄을 수정하고 Windows 스케줄러 또는 SQL Server 에이전트에서 생성된 백업 작업의 이름을 변경해서는 안 됩니다.</block>
   <block id="5891deda92209d1d45144775b7d5c20d" category="admonition">Windows 스케줄러 또는 SQL Server 에이전트에서 생성된 백업 작업의 이름은 바꾸지 않아야 합니다.</block>
-  <block id="b4681b9eaef5652378ef9426e99a8f63" category="paragraph">Set-SmConfigSettings-Agent-configSettings@{"RESTTimeout"="20000000"} 명령을 실행하여 SnapCenter 서버의 RESTTimeout 매개 변수 값을 20000000 ms로 늘려야 합니다. 데이터베이스 크기에 따라 시간 초과 값을 변경할 수 있으며 설정할 수 있는 최대값은 86400,000ms입니다.</block>
   <block id="2bdfb7ceab741b8d183afcf3b24c6f17" category="list-text">클론 수명주기 마법사 페이지의 대부분의 필드는 별도의 설명이 필요 없습니다. 다음 정보는 지침이 필요한 필드에 대해 설명합니다.</block>
   <block id="59080c688ea671f9f0cc2eed3afb7bf8" category="paragraph">암호에 큰따옴표(") 또는 백틱(')을 사용하지 마십시오. 보다 작음(&lt;) 및 느낌표(!)를 사용해서는 안 됩니다. 암호를 사용한 기호. 예를 들어 LessThan &lt;!10, Lessthan10 &lt;!, backtick'12.</block>
   <block id="0352418be0d30e5f0f0b3f664c74e1aa" category="admonition">플러그인의 페일오버 또는 페일백 중에는 플러그인 전체 상태가 즉시 업데이트되지 않습니다. 호스트 및 플러그인의 전체 상태는 후속 호스트 새로 고침 작업 중에 업데이트됩니다.</block>
@@ -10021,7 +10010,6 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="5cc2c9cf723f9c030ee0935b1337ded5" category="list-text"><block ref="5cc2c9cf723f9c030ee0935b1337ded5" category="inline-link-macro-rx"></block></block>
   <block id="a1d8dea10cdab017f6a1c2d770f6be65" category="list-text">SUSE Linux Enterprise Server (SLES) 15 SP7</block>
   <block id="c91e8c6763a921eb764580dc26d685d1" category="admonition">SnapCenter 서버가 SnapCenter 저장소가 설치된 드라이브와 동일한 드라이브에 있는 경우 15GB의 여유 공간을 확보하는 것이 좋습니다.</block>
-  <block id="5547b25f8a3b9fbac53f2af4ca70e69a" category="list-text">ASP.NET Core Runtime 10.0.10 Hosting Bundle(또는 이후 버전)</block>
   <block id="f215a2665aa7af927ef956b65cff8d31" category="list-text">PowerShell 7.6.4 이상</block>
   <block id="b2ee912b91d69b435159c7c3f6df7f5f" category="cell">숫자</block>
   <block id="c5381dc540506dbb210e2d300554e4cd" category="cell">방화벽</block>
@@ -10272,4 +10260,28 @@ NetApp ® Single Mailbox Recovery는 2023년 5월 12일 EOA(End of Availability)
   <block id="c9fd4d77bd3a24e6cb696e04175300d4" category="list-text">플러그인 업그레이드의 경우 대상 SnapCenter 릴리스에서 지원하는 Java 버전을 사용하십시오. 구성 요소만 업그레이드하는 경우 설치된 릴리스에서 지원하는 Java 버전을 사용하십시오. SnapCenter 6.2.1 이상 버전은 Java 17이 필요하고, SnapCenter 6.2 이하 버전은 Java 11이 필요합니다.</block>
   <block id="6e4038762f1e57c2f59337c54c7ec629" category="list-text">사이트 설치 경로가 <block ref="ad6569b575c0a3830082f4336038186a" prefix=" " category="inline-code"></block>과(와) 다른 경우 해당 경로를 사용하십시오.</block>
   <block id="cdb508c5003a271ccfca09ba1d27ea95" category="sidebar">호스트를 최신 SnapCenter 버전으로 업그레이드</block>
+  <block id="d5fda164bdd74f6422bd307aaf09a590" category="list-text">ASP.NET Core 런타임</block>
+  <block id="3d265b4e1eeef0ddf17881fa003b18cc" category="list-text">PowerShell</block>
+  <block id="5524407a6ed42e7fca75c6e044296db3" category="inline-xref">ASP.NET Core 및 PowerShell 지원 버전</block>
+  <block id="bd0e61db8a1759e4c4910bcbb6c3ffd1" category="paragraph">자세한 내용은 <block ref="1b82811832923331cfe8cfc07ffcd8bc" category="inline-xref-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="b4244340f0935c1a99a9f6b1a5c587ed" category="cell">*구성 요소*</block>
+  <block id="fe27ea408a693211669696fca042a3c4" category="cell">*SnapCenter 6.2.3*</block>
+  <block id="d4f14f25a2c405a81b3456479f56a005" category="cell">*SnapCenter 6.2.2*</block>
+  <block id="7c531cd30451c6a958af5eebbfc25666" category="cell">*SnapCenter 6.2.1P1*</block>
+  <block id="8f3fec66ca081b2ca50f05e504f75772" category="cell">*SnapCenter 6.2*</block>
+  <block id="254f1f9e8a29d779f07d61bdbb3f1341" category="paragraph">ASP.NET Core</block>
+  <block id="4efc205dcb1de138f79fe6ab7c871314" category="paragraph">10.0.10 Hosting Bundle 이상 (10.x 버전만 해당)</block>
+  <block id="1129628f3d9fc6836905b15527beb2ef" category="paragraph">10.0.7 Hosting Bundle 이상</block>
+  <block id="0955e9855c762fff21d3256c990b6a1f" category="paragraph">8.0.24 호스팅 번들 이상, 9.0 미만 버전</block>
+  <block id="0f788687d96cef816fc62579513c0a5e" category="paragraph">8.0.12 Hosting Bundle 이상, 9.0 미만 버전</block>
+  <block id="cb4ba9828d3cc4d267f22d0340508ab6" category="summary">SQL Server 상태, 예약된 작업, 시간 초과 등 Microsoft SQL Server용 SnapCenter 플러그인 백업에서 SQL Server 데이터베이스를 복원하기 위한 요구 사항을 검토하십시오.</block>
+  <block id="b59eb117a356ac95271af0a54c89eeed" category="paragraph">Microsoft SQL Server용 SnapCenter 플러그인 백업에서 SQL Server 데이터베이스를 성공적으로 복원하려면 대상 SQL Server 인스턴스를 준비하고, 충돌하는 작업을 비활성화하며, 권한 및 스토리지 액세스를 확인하십시오.</block>
+  <block id="f399917df2e2cb48816c70152d626377" category="paragraph">AG 백업 복원은 다음 조건 중 하나가 충족될 경우 실패합니다:</block>
+  <block id="c0880dc62be7d831c6de872758ff75db" category="list-text">RBAC 사용자가 플러그인을 설치하고 관리자가 AG 백업을 복원하려는 경우</block>
+  <block id="7aff1b5ff43c1a7e9676619b1fb8ea75" category="list-text">관리자가 플러그인을 설치하고 RBAC 사용자가 AG 백업을 복원하려고 하면</block>
+  <block id="fa6c18691f3f627c3d40faf532d92dc8" category="list-text">Microsoft 핫픽스 KB2887595를 설치해야 합니다.</block>
+  <block id="3880471fde49c20355634ff5c0e60a11" category="list-text">리소스 그룹 또는 데이터베이스를 백업해 두어야 합니다.</block>
+  <block id="730c164da42e1071da059ab05bd787a9" category="list-text">데이터베이스 크기가 테라바이트(TB) 단위인 경우 복원 작업 시간 초과가 발생할 수 있습니다.</block>
+  <block id="0d65e25d370b2623a9a608d32a4aef1d" category="paragraph">다음 명령을 실행하여 SnapCenter 서버의 RESTTimeout 매개변수 값을 20000000 ms로 늘려야 합니다: Set-SmConfigSettings -Agent -configSettings @{"RESTTimeout" = "20000000"}. 데이터베이스 크기에 따라 타임아웃 값을 변경할 수 있으며, 최대 86400000 ms까지 설정할 수 있습니다.</block>
+  <block id="aa16059b6a0b035bda7d538530c0d923" category="paragraph">데이터베이스가 온라인 상태인 동안 복원하려면 복원 페이지에서 온라인 복원 옵션을 활성화하십시오.</block>
 </blocks>

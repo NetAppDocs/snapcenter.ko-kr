@@ -117,11 +117,12 @@ NOTE: SnapCenter 서버가 SnapCenter 저장소가 설치된 드라이브와 동
  a| 
 필요한 소프트웨어 패키지
  a| 
-* ASP.NET Core Runtime 10.0.10 Hosting Bundle(또는 이후 버전)
-* PowerShell 7.6.4 이상
+* ASP.NET Core 런타임
+* PowerShell
++
+자세한 내용은 <<supported-versions,ASP.NET Core 및 PowerShell 지원 버전>>을(를) 참조하십시오.
 
 
-특정 SnapCenter 버전에 대해 검증된 최신 버전의 ASP.NET Core 및 PowerShell은 link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter 소프트웨어 릴리스 노트"^]을 참조하십시오.
 
 NET 관련 문제 해결에 대한 자세한 내용은 을 참조하십시오 https://kb.netapp.com/Advice_and_Troubleshooting/Data_Protection_and_Security/SnapCenter/SnapCenter_upgrade_or_install_fails_with_%22This_KB_is_not_related_to_the_OS%22["인터넷에 연결되지 않은 기존 시스템의 경우 SnapCenter 업그레이드 또는 설치가 실패합니다"^].
  a| 
@@ -136,6 +137,32 @@ PAM(Pluggable Authentication Modules)은 시스템 관리자가 인증을 수행
 
 
 |===
+
+
+[[supported-versions-for-asp-net-core-and-powershell]]
+[[supported-versions]]
+== ASP.NET Core 및 PowerShell 지원 버전
+
+|===
+
+
+| *구성 요소* | *SnapCenter 6.2.3* | *SnapCenter 6.2.2* | *SnapCenter 6.2.1P1* | *SnapCenter 6.2* 
+
+
+ a| 
+ASP.NET Core
+ a| 
+10.0.10 Hosting Bundle 이상 (10.x 버전만 해당)
+ a| 
+10.0.7 Hosting Bundle 이상
+ a| 
+8.0.24 호스팅 번들 이상, 9.0 미만 버전
+ a| 
+8.0.12 Hosting Bundle 이상, 9.0 미만 버전
+
+|===
+특정 SnapCenter 버전에 대해 검증된 최신 버전의 ASP.NET Core 및 PowerShell은 link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter 소프트웨어 릴리스 노트"^]을 참조하십시오.
+
 
 NOTE: ASP.NET Core는 Windows의 SnapCenter 서버에 있는 임시 파일 시스템에 액세스하려면 IIS_IUSRS가 필요합니다.
 

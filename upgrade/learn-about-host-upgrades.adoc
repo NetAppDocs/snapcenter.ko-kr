@@ -7,7 +7,7 @@ summary: 업그레이드 노트에는 더 이상 사용되지 않는 기능을 �
 = 호스트를 최신 SnapCenter 버전으로 업그레이드하십시오
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: ../media/
 
 
 [role="lead"]
